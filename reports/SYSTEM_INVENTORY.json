@@ -1,0 +1,120 @@
+{
+  "observed_at": "2026-12-02T16:52:07+03:00",
+  "evidence": "logs/phase-00-discovery.log",
+  "operating_system": {
+    "distribution": "Ubuntu",
+    "release": "22.04.5 LTS",
+    "codename": "jammy",
+    "kernel": "6.8.0-149-generic",
+    "architecture": "x86_64",
+    "environment": "native Ubuntu",
+    "detected_virtualization": "none",
+    "boot_mode": "UEFI",
+    "secure_boot": "disabled"
+  },
+  "cpu": {
+    "model": "Intel Core i7-14700F",
+    "physical_cores": 20,
+    "logical_processors": 28
+  },
+  "ram": {
+    "usable_total_bytes": 33477873664,
+    "available_bytes": 28703256576
+  },
+  "swap": {
+    "type": "file",
+    "path": "/swapfile",
+    "total_bytes": 8589930496,
+    "used_bytes": 0
+  },
+  "storage": {
+    "disk": "/dev/nvme0n1",
+    "disk_capacity_bytes": 1000204886016,
+    "filesystem": "/dev/nvme0n1p5",
+    "filesystem_type": "ext4",
+    "mountpoint": "/",
+    "total_bytes": 105089261568,
+    "available_bytes": 64048406528,
+    "shared_paths": [
+      "workspace",
+      "/var",
+      "/tmp"
+    ]
+  },
+  "gpu": {
+    "model": "NVIDIA GeForce RTX 4060",
+    "pci_id": "10de:2808",
+    "driver": "580.178.04",
+    "driver_package": "nvidia-driver-580-open",
+    "package_version": "580.178.04-0ubuntu0.22.04.1",
+    "memory_total_mib": 8188,
+    "memory_used_mib": 383,
+    "memory_free_mib": 7420,
+    "utilization_percent": 23,
+    "nvidia_smi_exit_code": 0
+  },
+  "tools": {
+    "python3": {
+      "version": "3.10.12",
+      "path": "/usr/bin/python3"
+    },
+    "git": {
+      "version": "2.34.1",
+      "path": "/usr/bin/git"
+    },
+    "node": {
+      "on_path": false
+    },
+    "npm": {
+      "on_path": false
+    },
+    "docker": {
+      "on_path": false
+    },
+    "ollama": {
+      "on_path": false
+    }
+  },
+  "systemd": {
+    "version": "249.11-0ubuntu3.23",
+    "pid_1": true,
+    "status": "running",
+    "units": {
+      "ollama": "not-found",
+      "docker.service": "not-found",
+      "docker.socket": "not-found"
+    }
+  },
+  "listeners": {
+    "checked_tcp_ports": [
+      11434,
+      2375,
+      2376
+    ],
+    "active": [],
+    "docker_socket_detected": false,
+    "podman_socket_detected": false
+  },
+  "repository": {
+    "initialized": true,
+    "initial_branch": "main",
+    "remote_count": 0
+  },
+  "target_model": {
+    "tag": "nemotron-3.5-lightning:30b-a3b-q4_K_M",
+    "registry_short_id": "e7a64ff15fb1",
+    "advertised_size": "25 GB",
+    "architecture": "nemotron_h_moe",
+    "quantization": "Q4_K_M",
+    "installed": false,
+    "url": "https://ollama.com/library/nemotron-3.5-lightning:30b-a3b-q4_K_M"
+  },
+  "feasibility": {
+    "disk": "sufficient for one advertised download",
+    "gpu_weights_fit": false,
+    "cpu_gpu_split_required_for_practical_use": true,
+    "approval_to_proceed": "conditional on runtime compatibility and measured memory headroom",
+    "first_benchmark_context_tokens": 4096,
+    "verified_safe_context_tokens": null
+  }
+}

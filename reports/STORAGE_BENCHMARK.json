@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "observed_at": "2026-12-02T19:25:34+03:00",
+  "volume_uuid": "F01A12D61A1299A4",
+  "mount_point": "/media/matisse/New Volume",
+  "archive_directory": "/media/matisse/New Volume/ASRLab-Archive",
+  "archive_directory_created": true,
+  "archive_mode": "0o700",
+  "temporary_file_deleted": true,
+  "bytes": 67108864,
+  "write": {
+    "method": "sequential file write with fsync",
+    "seconds": 0.6069001159994514,
+    "MB_per_second": 110.57645604414527,
+    "exit_code": 0
+  },
+  "read": {
+    "method": "direct I/O (dd iflag=direct)",
+    "seconds": 0.5138881339989894,
+    "MB_per_second": 130.59041367188289,
+    "direct_dd_exit_code": 0
+  },
+  "external_available_bytes": 999859277824,
+  "limit": "One 64 MiB sample on the mounted filesystem. File placement and drive caches can affect results."
+}

@@ -1,0 +1,20 @@
+# Assisted reference implementation execution
+
+**Stopped at offline runtime verification.** The approved rootless internal bridge blocked outbound access. Docker recorded the requested `127.0.0.1:54819` binding in the container configuration but reported a null active mapping for `8080/tcp`. Connections to the host loopback port were refused through the probe deadline. The container was stopped. Container restart acceptance and release validation could therefore not proceed. [Runtime transcript](../state/reference_implementation/execution-1/offline-runtime-04.log) · [Reference status](../state/reference_implementation/execution-1/REFERENCE_STATUS.json)
+
+BKANBER authorized the exact plan SHA-256 `5ef6602c9c380f36954b498db5e91e8ae71833a0cd7250a51e38f89f87ab548d`. The reference workspace contains implementations for all 34 tasks, including the 20 Codex-completed tasks. It retains the 14 checkpoint definitions, two byte-identical Nemotron functions, the approved schema, and the original interface signatures. The provenance manifest identifies original code and Codex adaptations. [Reference entrypoint](../reference_work/ASRLAB-EQUIPMENT-001/app.py) · [Authorization](../state/reference_implementation/execution-1/AUTHORIZATION.json) · [Artifact provenance](../state/reference_implementation/execution-1/REFERENCE_ARTIFACT_PROVENANCE.json)
+
+| Gate | Evidence |
+| --- | --- |
+| Task and integrated acceptance | 73 passing tests across seven rootless suites, including all 34 original task fixtures and all 14 original pilot tests |
+| Integrated lifecycle and defensive checks | Supplemental tests passed rollback, backup/restore, deletion and history persistence, same-origin handling, output headers, and validation boundaries |
+| Browser performance | Chrome 158 measured **46.3 ms p95** on 50 list and 50 search operations against 1,000 records. The threshold was 2,000 ms. The automated browser run recorded zero nonlocal page requests |
+| Offline build | Local image built successfully from the digest-pinned existing base with build networking disabled and pulls off |
+| Offline application runtime | Nonroot startup and blocked egress passed. Host loopback access failed. Same-volume restart remained untested |
+| Remaining checks | Representative human usability, candidate-specific spreadsheet import, final technical documentation verification and release-candidate validation are pending |
+
+The full rootless suite preceded a reference-only SQLite compatibility fix. The copied schema loader restores the default authorizer policy with a pass-through callback because the Ubuntu host's Python 3.10 rejected the previous reset. The browser run exercised host startup on the corrected source, and the final image included the fix. The hold at offline runtime leaves the full suite pending against those final bytes. [Sandbox baseline](../state/reference_implementation/execution-1/sandbox-01/PASS.json) · [Browser evidence](../state/reference_implementation/execution-1/BROWSER_PERFORMANCE_PASS.json) · [Offline build](../state/reference_implementation/execution-1/offline-build-03.log)
+
+The reference evidence retains all 18 requirement mappings. FR-009 still needs its candidate-specific spreadsheet import, FR-011 still needs the container restart proof, and NFR-002 and NFR-006 remain gated by the runtime result. NFR-004 still needs a representative operator. The complete 18-requirement acceptance remains open. [Independent verification plan](../state/reference_implementation/proposal-1/INDEPENDENT_VERIFICATION_PLAN.md)
+
+There were zero model calls or downloads, and the historical workflow snapshot and database matched their pre-run SHA-256 hashes. Storage forecasts cleared the 15 GiB reserve before development, sandbox tests, browser testing, builds and runtime tests. Production deployment and final release remain unauthorized. [Initial disk preflight](../state/reference_implementation/execution-1/INITIAL_PREFLIGHT.json) · [Final status and disk reading](../state/reference_implementation/execution-1/REFERENCE_STATUS.json)

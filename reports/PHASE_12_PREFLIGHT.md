@@ -1,0 +1,7 @@
+# Phase 12 preflight
+
+BKANBER approved architecture revision 2 for ASRLAB-EQUIPMENT-001. Its SHA-256 is `e4f4086b441d59683bff1dd003752d512c3248cd73e5d376699eadbf0ab6ccdf`. The canonical architecture, review attachments, and requirements revision 4 package were verified. Both approval records are stored in the controller. [Architecture approval receipt](../logs/architecture-revision-2-approval.json) · [Workflow state](../state/WORKFLOW_STATUS.json)
+
+The Phase 12 host checks confirmed the exact local Nemotron model digest, loopback-only services, disabled cloud inference, a single concurrent request configured in the Gateway and Ollama, and rootless Docker 29.10.1 using cgroup v2. The existing private role profile passed effective policy checks for all eight isolated workspaces. Internal storage had 32,050,569,216 bytes available, above the 15 GiB reserve. Git reports an existing repository with an unborn `main` branch. [Host checks](../logs/phase-12-preflight-host.json) · [Role checks](../logs/phase-12-preflight-roles.json)
+
+Seven controller and four downstream regressions passed. Implementation awaits separate explicit authorization. All downstream jobs remain blocked, live Phase 12 agent executions are zero, and application acceptance tests are `NOT_RUN`. Production deployment and final release approval remain gated. [Controller tests](../logs/phase-12-preflight-controller-tests.log) · [Downstream tests](../logs/phase-12-preflight-downstream-tests.log)

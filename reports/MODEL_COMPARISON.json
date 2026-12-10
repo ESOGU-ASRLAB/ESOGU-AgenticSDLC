@@ -1,0 +1,247 @@
+{
+  "candidate_a": {
+    "accepted": 0,
+    "calls": 12,
+    "calls_per_accepted": null,
+    "cloud_fallbacks": 0,
+    "controller_elapsed_seconds": 104.755,
+    "engine_stop_counts": {
+      "stop": 12
+    },
+    "failure_categories": {
+      "behavioral": 3,
+      "interface_or_source_policy": 9
+    },
+    "final_acceptance": 0.0,
+    "first_attempt_acceptance": 0.0,
+    "first_attempt_accepted": 0,
+    "first_load_seconds": 2.20544042,
+    "generation_tokens_per_second_mean": 51.53,
+    "manifest_sha256": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+    "minimum_free_ram_mib": 26389.85,
+    "model_seconds": 69.244,
+    "observed_false_rejections_of_fully_compliant_candidates": 0,
+    "output_tokens": 1565,
+    "peak_sampled_vram_mib": 5797,
+    "per_attempt_resources": [
+      {
+        "attempt": 1,
+        "generation_tokens_per_second": 51.106,
+        "load_seconds": 2.20544042,
+        "minimum_ram_available_mib": 26480.34,
+        "output_tokens": 101,
+        "peak_cpu_busy_percent": 11.87,
+        "peak_vram_mib": 5771,
+        "samples": 28,
+        "swap_in_pages": 14,
+        "swap_out_pages": 0,
+        "task": "register"
+      },
+      {
+        "attempt": 2,
+        "generation_tokens_per_second": 52.014,
+        "load_seconds": 0.00052017,
+        "minimum_ram_available_mib": 26503.03,
+        "output_tokens": 70,
+        "peak_cpu_busy_percent": 6.46,
+        "peak_vram_mib": 5771,
+        "samples": 8,
+        "swap_in_pages": 1,
+        "swap_out_pages": 0,
+        "task": "register"
+      },
+      {
+        "attempt": 3,
+        "generation_tokens_per_second": 50.928,
+        "load_seconds": 0.000721424,
+        "minimum_ram_available_mib": 26530.57,
+        "output_tokens": 66,
+        "peak_cpu_busy_percent": 7.61,
+        "peak_vram_mib": 5781,
+        "samples": 8,
+        "swap_in_pages": 7,
+        "swap_out_pages": 0,
+        "task": "register"
+      },
+      {
+        "attempt": 4,
+        "generation_tokens_per_second": 51.738,
+        "load_seconds": 0.001975921,
+        "minimum_ram_available_mib": 26435.94,
+        "output_tokens": 66,
+        "peak_cpu_busy_percent": 6.99,
+        "peak_vram_mib": 5773,
+        "samples": 8,
+        "swap_in_pages": 6,
+        "swap_out_pages": 0,
+        "task": "register"
+      },
+      {
+        "attempt": 1,
+        "generation_tokens_per_second": 51.185,
+        "load_seconds": 0.000553054,
+        "minimum_ram_available_mib": 26416.77,
+        "output_tokens": 136,
+        "peak_cpu_busy_percent": 7.54,
+        "peak_vram_mib": 5773,
+        "samples": 10,
+        "swap_in_pages": 0,
+        "swap_out_pages": 0,
+        "task": "history_append"
+      },
+      {
+        "attempt": 2,
+        "generation_tokens_per_second": 50.649,
+        "load_seconds": 0.000486005,
+        "minimum_ram_available_mib": 26404.01,
+        "output_tokens": 230,
+        "peak_cpu_busy_percent": 6.77,
+        "peak_vram_mib": 5774,
+        "samples": 14,
+        "swap_in_pages": 2,
+        "swap_out_pages": 0,
+        "task": "history_append"
+      },
+      {
+        "attempt": 3,
+        "generation_tokens_per_second": 51.828,
+        "load_seconds": 0.000443952,
+        "minimum_ram_available_mib": 26402.04,
+        "output_tokens": 171,
+        "peak_cpu_busy_percent": 9.61,
+        "peak_vram_mib": 5774,
+        "samples": 12,
+        "swap_in_pages": 1,
+        "swap_out_pages": 0,
+        "task": "history_append"
+      },
+      {
+        "attempt": 4,
+        "generation_tokens_per_second": 51.736,
+        "load_seconds": 0.000491533,
+        "minimum_ram_available_mib": 26409.99,
+        "output_tokens": 219,
+        "peak_cpu_busy_percent": 6.63,
+        "peak_vram_mib": 5776,
+        "samples": 13,
+        "swap_in_pages": 0,
+        "swap_out_pages": 0,
+        "task": "history_append"
+      },
+      {
+        "attempt": 1,
+        "generation_tokens_per_second": 51.722,
+        "load_seconds": 0.000475099,
+        "minimum_ram_available_mib": 26389.85,
+        "output_tokens": 136,
+        "peak_cpu_busy_percent": 7.13,
+        "peak_vram_mib": 5776,
+        "samples": 10,
+        "swap_in_pages": 0,
+        "swap_out_pages": 0,
+        "task": "search"
+      },
+      {
+        "attempt": 2,
+        "generation_tokens_per_second": 51.769,
+        "load_seconds": 0.00069215,
+        "minimum_ram_available_mib": 26392.16,
+        "output_tokens": 152,
+        "peak_cpu_busy_percent": 7.76,
+        "peak_vram_mib": 5797,
+        "samples": 11,
+        "swap_in_pages": 1267,
+        "swap_out_pages": 0,
+        "task": "search"
+      },
+      {
+        "attempt": 3,
+        "generation_tokens_per_second": 51.994,
+        "load_seconds": 0.000410114,
+        "minimum_ram_available_mib": 26412.49,
+        "output_tokens": 138,
+        "peak_cpu_busy_percent": 6.76,
+        "peak_vram_mib": 5797,
+        "samples": 10,
+        "swap_in_pages": 7,
+        "swap_out_pages": 0,
+        "task": "search"
+      },
+      {
+        "attempt": 4,
+        "generation_tokens_per_second": 51.688,
+        "load_seconds": 0.001254578,
+        "minimum_ram_available_mib": 26444.16,
+        "output_tokens": 80,
+        "peak_cpu_busy_percent": 7.16,
+        "peak_vram_mib": 5786,
+        "samples": 8,
+        "swap_in_pages": 216,
+        "swap_out_pages": 0,
+        "task": "search"
+      }
+    ],
+    "prompt_tokens": 3257,
+    "status": "COMPLETE",
+    "swap_in_pages": 1521,
+    "swap_out_pages": 0,
+    "tag": "qwen2.5-coder:7b",
+    "targeted_repairs": 3,
+    "tasks": {
+      "history_append": {
+        "attempts": 4,
+        "status": "FAIL"
+      },
+      "register": {
+        "attempts": 4,
+        "status": "FAIL"
+      },
+      "search": {
+        "attempts": 4,
+        "status": "FAIL"
+      }
+    },
+    "tasks_attempted": 3,
+    "tool_calls": 0,
+    "transport": "OpenClaw local CLI via unchanged native Ollama stream",
+    "unload": {
+      "elapsed_seconds": 0.085,
+      "model_removed": false,
+      "prompt_sent": false,
+      "unload_confirmed": true,
+      "was_resident": true
+    }
+  },
+  "candidate_b": {
+    "authorization_state": "PENDING",
+    "calls": 0,
+    "status": "NOT_AUTHORIZED",
+    "tag": "qwen2.5-coder:14b"
+  },
+  "complete_function_variant": {
+    "live_calls": 0,
+    "status": "OFFLINE_FIXTURE_VERIFIED"
+  },
+  "historical_nemotron": {
+    "accepted": 0,
+    "baseline_is_incomplete": true,
+    "calls": 4,
+    "controller_seconds_including_interruption": 7098.0,
+    "first_attempt_accepted": 0,
+    "generation_tokens_per_second": null,
+    "model_seconds": 34.428,
+    "output_tokens": 464,
+    "prompt_tokens": 1441,
+    "resources": null,
+    "tasks": {
+      "history_append": "NOT_ATTEMPTED",
+      "register": "FAIL",
+      "search": "NOT_ATTEMPTED"
+    },
+    "tasks_attempted": 1,
+    "transport": "OpenClaw Gateway"
+  },
+  "method": "r3 body format and same trusted tests",
+  "observed_at": "2026-12-02T23:07:47.967586+00:00",
+  "status": "COMPLETE"
+}

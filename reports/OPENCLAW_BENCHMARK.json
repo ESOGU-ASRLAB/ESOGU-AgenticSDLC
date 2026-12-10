@@ -1,0 +1,828 @@
+{
+  "started_at": "2026-12-02T19:06:12+03:00",
+  "checks": {
+    "01": {
+      "name": "Ollama health",
+      "status": "pass",
+      "evidence": {
+        "version": "0.40.19",
+        "manifest": "e7a64ff15fb174c42b4f463e5c888c4f2c7b9cabf9e8d65a1c0874405426c1b2",
+        "bytes": 25430749387
+      }
+    },
+    "02": {
+      "name": "Gateway health",
+      "status": "pass",
+      "evidence": {
+        "Restart": "no",
+        "MainPID": "60469",
+        "ControlGroup": "/user.slice/user-1000.slice/user@1000.service/app.slice/asrlab-openclaw-phase04.service",
+        "ActiveState": "active",
+        "SubState": "running",
+        "Transient": "yes",
+        "port": 18789,
+        "rpc_ok": true,
+        "health_ok": true
+      }
+    },
+    "03": {
+      "name": "Exact model selection",
+      "status": "pass",
+      "evidence": {
+        "configured_model": {
+          "primary": "ollama/nemotron-3.5-lightning:30b-a3b-q4_K_M",
+          "fallbacks": []
+        },
+        "catalog_entry": {
+          "key": "ollama/nemotron-3.5-lightning:30b-a3b-q4_K_M",
+          "name": "Nemotron 3.5 Lightning Q4_K_M",
+          "input": "text",
+          "contextWindow": 16384,
+          "contextTokens": 16384,
+          "local": true,
+          "available": true,
+          "tags": [
+            "default",
+            "configured"
+          ]
+        },
+        "api": "ollama",
+        "base_url": "http://127.0.0.1:11434",
+        "timeout_seconds": 300,
+        "runtime_options": {
+          "num_ctx": 16384,
+          "num_predict": 2048
+        }
+      }
+    },
+    "04": {
+      "name": "Basic local inference",
+      "status": "pass",
+      "evidence": {
+        "request": "basic",
+        "validated_value": "ASRLAB-READY"
+      }
+    },
+    "05": {
+      "name": "Structured JSON",
+      "status": "pass",
+      "evidence": {
+        "request": "structured",
+        "validated_value": {
+          "phase": 4,
+          "local": true,
+          "model": "Nemotron"
+        }
+      }
+    },
+    "06": {
+      "name": "Effective provider",
+      "status": "pass",
+      "evidence": {
+        "requested": "ollama/nemotron-3.5-lightning:30b-a3b-q4_K_M",
+        "execution_metadata": [
+          {
+            "provider": "ollama",
+            "model": "nemotron-3.5-lightning:30b-a3b-q4_K_M",
+            "transport": "gateway"
+          },
+          {
+            "provider": "ollama",
+            "model": "nemotron-3.5-lightning:30b-a3b-q4_K_M",
+            "transport": "gateway"
+          },
+          {
+            "provider": "ollama",
+            "model": "nemotron-3.5-lightning:30b-a3b-q4_K_M",
+            "transport": "gateway"
+          },
+          {
+            "provider": "ollama",
+            "model": "nemotron-3.5-lightning:30b-a3b-q4_K_M",
+            "transport": "gateway"
+          },
+          {
+            "provider": "ollama",
+            "model": "nemotron-3.5-lightning:30b-a3b-q4_K_M",
+            "transport": "gateway"
+          }
+        ]
+      }
+    },
+    "07": {
+      "name": "No fallback",
+      "status": "pass",
+      "evidence": {
+        "configured_providers": [
+          "ollama"
+        ],
+        "fallbacks": [],
+        "runs_without_reported_attempts": 5
+      }
+    },
+    "08": {
+      "name": "Actual runtime context",
+      "status": "pass",
+      "evidence": {
+        "allocated_tokens": 16384,
+        "runner_bytes": 6849885631,
+        "runner_gpu_bytes": 6371514775,
+        "ollama_ps": "NAME                                     ID              SIZE      PROCESSOR         CONTEXT    RUNNER      UNTIL              \nnemotron-3.5-lightning:30b-a3b-q4_K_M    e7a64ff15fb1    6.8 GB    7%/93% CPU/GPU    16384      llamacpp    4 minutes from now    \n"
+      }
+    },
+    "09": {
+      "name": "Resource utilization",
+      "status": "pass",
+      "evidence": {
+        "sample_count": 21,
+        "gateway_pid": 60469,
+        "gateway_peak_rss_kib": 1485900,
+        "ollama_main_pid": 11765,
+        "ollama_server_peak_rss_kib": 26016,
+        "ollama_runner_peak_rss_kib": 25305500,
+        "minimum_available_ram_kib": 26755304,
+        "peak_swap_used_kib": 677632,
+        "new_swap_page_outs": 13630,
+        "page_size_bytes": 4096,
+        "peak_gpu_utilization_percent": 95,
+        "peak_gpu_memory_mib": 6774,
+        "minimum_free_gpu_memory_mib": 1029,
+        "available_disk_bytes": 33029746688
+      }
+    },
+    "10": {
+      "name": "Repeated inference",
+      "status": "pass",
+      "evidence": {
+        "replies": [
+          {
+            "request": "repeat_1",
+            "validated_value": "ASRLAB-REPEAT-1"
+          },
+          {
+            "request": "repeat_2",
+            "validated_value": "ASRLAB-REPEAT-2"
+          },
+          {
+            "request": "repeat_3",
+            "validated_value": "ASRLAB-REPEAT-3"
+          }
+        ],
+        "stable_gateway_pid": 60469
+      }
+    },
+    "11": {
+      "name": "Local-only exposure",
+      "status": "pass",
+      "evidence": {
+        "local_endpoints": [
+          "127.0.0.1:11434",
+          "127.0.0.1:18789",
+          "[::1]:18789"
+        ],
+        "gateway_pid": 60469
+      }
+    },
+    "12": {
+      "name": "Security configuration",
+      "status": "warning",
+      "evidence": {
+        "summary": {
+          "critical": 0,
+          "warn": 1,
+          "info": 2
+        },
+        "findings": [
+          {
+            "checkId": "summary.attack_surface",
+            "severity": "info",
+            "title": "Exposure summary",
+            "detail": "groups: open=0, allowlist=0\ndirect messages: open=0\ntools.elevated: disabled\nhooks.webhooks: disabled\nhooks.internal: disabled\nbrowser control: disabled\ntrust model: personal assistant (one trusted operator boundary), not hostile multi-tenant on one shared gateway. For mutually untrusted users or organizations, run separate Gateways with separate credentials, ideally under separate OS users or hosts: https://docs.openclaw.ai/gateway/security/trust-model"
+          },
+          {
+            "checkId": "models.small_params",
+            "severity": "info",
+            "title": "Small models require sandboxing and web tools disabled",
+            "detail": "Small models (<=300B params) detected:\n- ollama/nemotron-3.5-lightning:30b-a3b-q4_K_M (30B) @ agents.defaults.model.primary (ok; sandbox=off; web=[off])\nNo web/browser tools detected for these models.\nSmall models are not recommended for untrusted inputs.",
+            "remediation": "If you must use small models, disable web_search/web_fetch/browser globally or for each small model with tools.byProvider[\"provider/model\"].deny=[\"group:web\",\"browser\"]; use agents.defaults.sandbox.mode=\"all\" for defense in depth."
+          },
+          {
+            "checkId": "gateway.probe_failed",
+            "severity": "warn",
+            "title": "Gateway check failed (deep)",
+            "detail": "missing scope: operator.read",
+            "remediation": "Run \"openclaw status --all\" to debug connectivity/auth, then re-run \"openclaw security audit --deep\"."
+          }
+        ],
+        "deep": {
+          "gateway": {
+            "attempted": true,
+            "url": "ws://127.0.0.1:18789",
+            "ok": false,
+            "error": "missing scope: operator.read",
+            "close": null
+          }
+        }
+      }
+    }
+  },
+  "requests": [
+    {
+      "name": "basic",
+      "exit_code": 0,
+      "duration_seconds": 2.259,
+      "response": "ASRLAB-READY",
+      "provider": "ollama",
+      "model": "nemotron-3.5-lightning:30b-a3b-q4_K_M",
+      "transport": "gateway",
+      "attempts": [],
+      "usage": {
+        "usageReport": {
+          "state": "available"
+        },
+        "input": 4,
+        "output": 7,
+        "cacheRead": 68,
+        "cacheWrite": 0,
+        "total": 79,
+        "cost": {
+          "total": 0
+        }
+      },
+      "last_call_usage": {
+        "input": 4,
+        "output": 7,
+        "cacheRead": 68,
+        "cacheWrite": 0,
+        "cacheTelemetry": {
+          "state": "available"
+        },
+        "cost": {
+          "total": 0
+        },
+        "contextUsage": {
+          "state": "available",
+          "promptTokens": 72,
+          "totalTokens": 79
+        },
+        "usageReport": {
+          "state": "available"
+        },
+        "total": 79
+      },
+      "samples": [
+        {
+          "elapsed_seconds": 0,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1182148,
+          "ollama_rss_kib_by_pid": {
+            "11765": 25700,
+            "61491": 25198472
+          },
+          "ram_available_kib": 27243516,
+          "swap_used_kib": 623872,
+          "swap_out_pages": 170998,
+          "gpu_used_mib": 6762,
+          "gpu_free_mib": 1041,
+          "gpu_utilization_percent": 6,
+          "disk_free_bytes": 33032200192
+        },
+        {
+          "elapsed_seconds": 1.001,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1182152,
+          "ollama_rss_kib_by_pid": {
+            "11765": 25700,
+            "61491": 25198472
+          },
+          "ram_available_kib": 27063868,
+          "swap_used_kib": 623872,
+          "swap_out_pages": 170998,
+          "gpu_used_mib": 6762,
+          "gpu_free_mib": 1041,
+          "gpu_utilization_percent": 6,
+          "disk_free_bytes": 33032196096
+        },
+        {
+          "elapsed_seconds": 2.017,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1400352,
+          "ollama_rss_kib_by_pid": {
+            "11765": 25712,
+            "61491": 25200376
+          },
+          "ram_available_kib": 26849188,
+          "swap_used_kib": 623872,
+          "swap_out_pages": 170998,
+          "gpu_used_mib": 6762,
+          "gpu_free_mib": 1042,
+          "gpu_utilization_percent": 6,
+          "disk_free_bytes": 33031249920
+        },
+        {
+          "elapsed_seconds": 2.259,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1485900,
+          "ollama_rss_kib_by_pid": {
+            "11765": 25712,
+            "61491": 25200376
+          },
+          "ram_available_kib": 27055888,
+          "swap_used_kib": 642816,
+          "swap_out_pages": 175730,
+          "gpu_used_mib": 6762,
+          "gpu_free_mib": 1042,
+          "gpu_utilization_percent": 6,
+          "disk_free_bytes": 33031249920
+        }
+      ]
+    },
+    {
+      "name": "structured",
+      "exit_code": 0,
+      "duration_seconds": 3.281,
+      "response": "{\"phase\": 4, \"local\": true, \"model\": \"Nemotron\"}",
+      "provider": "ollama",
+      "model": "nemotron-3.5-lightning:30b-a3b-q4_K_M",
+      "transport": "gateway",
+      "attempts": [],
+      "usage": {
+        "usageReport": {
+          "state": "available"
+        },
+        "input": 96,
+        "output": 19,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 115,
+        "cost": {
+          "total": 0
+        }
+      },
+      "last_call_usage": {
+        "input": 96,
+        "output": 19,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "cacheTelemetry": {
+          "state": "available"
+        },
+        "cost": {
+          "total": 0
+        },
+        "contextUsage": {
+          "state": "available",
+          "promptTokens": 96,
+          "totalTokens": 115
+        },
+        "usageReport": {
+          "state": "available"
+        },
+        "total": 115
+      },
+      "samples": [
+        {
+          "elapsed_seconds": 0,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1485900,
+          "ollama_rss_kib_by_pid": {
+            "11765": 25776,
+            "61491": 25200376
+          },
+          "ram_available_kib": 27031452,
+          "swap_used_kib": 642816,
+          "swap_out_pages": 175730,
+          "gpu_used_mib": 6762,
+          "gpu_free_mib": 1042,
+          "gpu_utilization_percent": 6,
+          "disk_free_bytes": 33031249920
+        },
+        {
+          "elapsed_seconds": 1.0,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1388240,
+          "ollama_rss_kib_by_pid": {
+            "11765": 25776,
+            "61491": 25200376
+          },
+          "ram_available_kib": 26866008,
+          "swap_used_kib": 642560,
+          "swap_out_pages": 175730,
+          "gpu_used_mib": 6760,
+          "gpu_free_mib": 1044,
+          "gpu_utilization_percent": 5,
+          "disk_free_bytes": 33031241728
+        },
+        {
+          "elapsed_seconds": 2.016,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1395828,
+          "ollama_rss_kib_by_pid": {
+            "11765": 25776,
+            "61491": 25151880
+          },
+          "ram_available_kib": 26890684,
+          "swap_used_kib": 642560,
+          "swap_out_pages": 175730,
+          "gpu_used_mib": 6764,
+          "gpu_free_mib": 1040,
+          "gpu_utilization_percent": 84,
+          "disk_free_bytes": 33031172096
+        },
+        {
+          "elapsed_seconds": 3.036,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1375752,
+          "ollama_rss_kib_by_pid": {
+            "11765": 25792,
+            "61491": 25200644
+          },
+          "ram_available_kib": 26823260,
+          "swap_used_kib": 642560,
+          "swap_out_pages": 175730,
+          "gpu_used_mib": 6763,
+          "gpu_free_mib": 1040,
+          "gpu_utilization_percent": 93,
+          "disk_free_bytes": 33031172096
+        },
+        {
+          "elapsed_seconds": 3.281,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1378596,
+          "ollama_rss_kib_by_pid": {
+            "11765": 25792,
+            "61491": 25200660
+          },
+          "ram_available_kib": 26965896,
+          "swap_used_kib": 642560,
+          "swap_out_pages": 175730,
+          "gpu_used_mib": 6763,
+          "gpu_free_mib": 1041,
+          "gpu_utilization_percent": 93,
+          "disk_free_bytes": 33030823936
+        }
+      ]
+    },
+    {
+      "name": "repeat_1",
+      "exit_code": 0,
+      "duration_seconds": 2.887,
+      "response": "ASRLAB-REPEAT-1",
+      "provider": "ollama",
+      "model": "nemotron-3.5-lightning:30b-a3b-q4_K_M",
+      "transport": "gateway",
+      "attempts": [],
+      "usage": {
+        "usageReport": {
+          "state": "available"
+        },
+        "input": 75,
+        "output": 10,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 85,
+        "cost": {
+          "total": 0
+        }
+      },
+      "last_call_usage": {
+        "input": 75,
+        "output": 10,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "cacheTelemetry": {
+          "state": "available"
+        },
+        "cost": {
+          "total": 0
+        },
+        "contextUsage": {
+          "state": "available",
+          "promptTokens": 75,
+          "totalTokens": 85
+        },
+        "usageReport": {
+          "state": "available"
+        },
+        "total": 85
+      },
+      "samples": [
+        {
+          "elapsed_seconds": 0,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1378596,
+          "ollama_rss_kib_by_pid": {
+            "11765": 25792,
+            "61491": 25200660
+          },
+          "ram_available_kib": 26950052,
+          "swap_used_kib": 642560,
+          "swap_out_pages": 175730,
+          "gpu_used_mib": 6763,
+          "gpu_free_mib": 1041,
+          "gpu_utilization_percent": 93,
+          "disk_free_bytes": 33030823936
+        },
+        {
+          "elapsed_seconds": 1.0,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1378612,
+          "ollama_rss_kib_by_pid": {
+            "11765": 25792,
+            "61491": 25200660
+          },
+          "ram_available_kib": 26807000,
+          "swap_used_kib": 642560,
+          "swap_out_pages": 175730,
+          "gpu_used_mib": 6762,
+          "gpu_free_mib": 1041,
+          "gpu_utilization_percent": 4,
+          "disk_free_bytes": 33030823936
+        },
+        {
+          "elapsed_seconds": 2.019,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1385796,
+          "ollama_rss_kib_by_pid": {
+            "11765": 25816,
+            "61491": 25250300
+          },
+          "ram_available_kib": 26800956,
+          "swap_used_kib": 657152,
+          "swap_out_pages": 179431,
+          "gpu_used_mib": 6760,
+          "gpu_free_mib": 1043,
+          "gpu_utilization_percent": 6,
+          "disk_free_bytes": 33030492160
+        },
+        {
+          "elapsed_seconds": 2.887,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1388892,
+          "ollama_rss_kib_by_pid": {
+            "11765": 25820,
+            "61491": 25299084
+          },
+          "ram_available_kib": 27133368,
+          "swap_used_kib": 667904,
+          "swap_out_pages": 182217,
+          "gpu_used_mib": 6762,
+          "gpu_free_mib": 1041,
+          "gpu_utilization_percent": 91,
+          "disk_free_bytes": 33030144000
+        }
+      ]
+    },
+    {
+      "name": "repeat_2",
+      "exit_code": 0,
+      "duration_seconds": 2.887,
+      "response": "ASRLAB-REPEAT-2",
+      "provider": "ollama",
+      "model": "nemotron-3.5-lightning:30b-a3b-q4_K_M",
+      "transport": "gateway",
+      "attempts": [],
+      "usage": {
+        "usageReport": {
+          "state": "available"
+        },
+        "input": 75,
+        "output": 10,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 85,
+        "cost": {
+          "total": 0
+        }
+      },
+      "last_call_usage": {
+        "input": 75,
+        "output": 10,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "cacheTelemetry": {
+          "state": "available"
+        },
+        "cost": {
+          "total": 0
+        },
+        "contextUsage": {
+          "state": "available",
+          "promptTokens": 75,
+          "totalTokens": 85
+        },
+        "usageReport": {
+          "state": "available"
+        },
+        "total": 85
+      },
+      "samples": [
+        {
+          "elapsed_seconds": 0,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1388892,
+          "ollama_rss_kib_by_pid": {
+            "11765": 25820,
+            "61491": 25299084
+          },
+          "ram_available_kib": 27114904,
+          "swap_used_kib": 667904,
+          "swap_out_pages": 182217,
+          "gpu_used_mib": 6762,
+          "gpu_free_mib": 1041,
+          "gpu_utilization_percent": 91,
+          "disk_free_bytes": 33030144000
+        },
+        {
+          "elapsed_seconds": 1.0,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1388900,
+          "ollama_rss_kib_by_pid": {
+            "11765": 25820,
+            "61491": 25299084
+          },
+          "ram_available_kib": 26755872,
+          "swap_used_kib": 667904,
+          "swap_out_pages": 182217,
+          "gpu_used_mib": 6762,
+          "gpu_free_mib": 1041,
+          "gpu_utilization_percent": 5,
+          "disk_free_bytes": 33030144000
+        },
+        {
+          "elapsed_seconds": 2.02,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1372572,
+          "ollama_rss_kib_by_pid": {
+            "11765": 25888,
+            "61491": 25250788
+          },
+          "ram_available_kib": 26759036,
+          "swap_used_kib": 667904,
+          "swap_out_pages": 182217,
+          "gpu_used_mib": 6768,
+          "gpu_free_mib": 1035,
+          "gpu_utilization_percent": 6,
+          "disk_free_bytes": 33029812224
+        },
+        {
+          "elapsed_seconds": 2.887,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1376676,
+          "ollama_rss_kib_by_pid": {
+            "11765": 25892,
+            "61491": 25305396
+          },
+          "ram_available_kib": 26945928,
+          "swap_used_kib": 667904,
+          "swap_out_pages": 182217,
+          "gpu_used_mib": 6773,
+          "gpu_free_mib": 1031,
+          "gpu_utilization_percent": 93,
+          "disk_free_bytes": 33029750784
+        }
+      ]
+    },
+    {
+      "name": "repeat_3",
+      "exit_code": 0,
+      "duration_seconds": 2.853,
+      "response": "ASRLAB-REPEAT-3",
+      "provider": "ollama",
+      "model": "nemotron-3.5-lightning:30b-a3b-q4_K_M",
+      "transport": "gateway",
+      "attempts": [],
+      "usage": {
+        "usageReport": {
+          "state": "available"
+        },
+        "input": 75,
+        "output": 10,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 85,
+        "cost": {
+          "total": 0
+        }
+      },
+      "last_call_usage": {
+        "input": 75,
+        "output": 10,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "cacheTelemetry": {
+          "state": "available"
+        },
+        "cost": {
+          "total": 0
+        },
+        "contextUsage": {
+          "state": "available",
+          "promptTokens": 75,
+          "totalTokens": 85
+        },
+        "usageReport": {
+          "state": "available"
+        },
+        "total": 85
+      },
+      "samples": [
+        {
+          "elapsed_seconds": 0,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1376676,
+          "ollama_rss_kib_by_pid": {
+            "11765": 25892,
+            "61491": 25305396
+          },
+          "ram_available_kib": 26928064,
+          "swap_used_kib": 667904,
+          "swap_out_pages": 182217,
+          "gpu_used_mib": 6773,
+          "gpu_free_mib": 1031,
+          "gpu_utilization_percent": 93,
+          "disk_free_bytes": 33029750784
+        },
+        {
+          "elapsed_seconds": 1.0,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1375648,
+          "ollama_rss_kib_by_pid": {
+            "11765": 25892,
+            "61491": 25305396
+          },
+          "ram_available_kib": 26755304,
+          "swap_used_kib": 677376,
+          "swap_out_pages": 184564,
+          "gpu_used_mib": 6774,
+          "gpu_free_mib": 1029,
+          "gpu_utilization_percent": 6,
+          "disk_free_bytes": 33029750784
+        },
+        {
+          "elapsed_seconds": 2.018,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1376152,
+          "ollama_rss_kib_by_pid": {
+            "11765": 25996,
+            "61491": 25256716
+          },
+          "ram_available_kib": 26858148,
+          "swap_used_kib": 677632,
+          "swap_out_pages": 184628,
+          "gpu_used_mib": 6774,
+          "gpu_free_mib": 1029,
+          "gpu_utilization_percent": 6,
+          "disk_free_bytes": 33029746688
+        },
+        {
+          "elapsed_seconds": 2.853,
+          "gateway_pid": 60469,
+          "gateway_rss_kib": 1378116,
+          "ollama_rss_kib_by_pid": {
+            "11765": 26016,
+            "61491": 25305500
+          },
+          "ram_available_kib": 27154516,
+          "swap_used_kib": 677632,
+          "swap_out_pages": 184628,
+          "gpu_used_mib": 6774,
+          "gpu_free_mib": 1029,
+          "gpu_utilization_percent": 95,
+          "disk_free_bytes": 33029746688
+        }
+      ]
+    }
+  ],
+  "finished_at": "2026-12-02T19:06:38+03:00",
+  "summary": {
+    "pass": 11,
+    "warning": 1,
+    "fail": 0,
+    "not_run": 0
+  },
+  "measurement_notes": {
+    "generation_speed": "Gateway reports token usage but does not expose isolated generation duration.",
+    "context_pressure": "Raw inference excludes the full agent system prompt and tools."
+  },
+  "additional_verification": {
+    "invalid_gateway_token": {
+      "rejected": true,
+      "exit_code": 1,
+      "reason": "token mismatch"
+    },
+    "authenticated_status_rpc": {
+      "exit_code": 0
+    },
+    "deep_audit_repeat": {
+      "exit_code": 0,
+      "critical": 0,
+      "warning": "missing scope: operator.read"
+    },
+    "installer_and_startup_idempotency": {
+      "exit_code": 0,
+      "gateway_pid_unchanged": true
+    },
+    "evidence": "logs/phase-04-installation.log"
+  }
+}

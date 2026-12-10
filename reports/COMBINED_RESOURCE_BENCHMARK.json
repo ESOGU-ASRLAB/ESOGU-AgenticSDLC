@@ -1,0 +1,1090 @@
+{
+  "status": "PASS",
+  "started_at": "2026-12-02T20:50:12.284979+03:00",
+  "profile": "/home/matisse/.local/share/asrlab-openclaw/phase05/smoke.vLHe4BXn",
+  "container": "42da9eaa5bf9de781fca4c038c477e4677417b5948de4862afcef5821fc0369e",
+  "samples": [
+    {
+      "elapsed_seconds": 0.0,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 843348,
+      "ollama_rss_kib_by_pid": {
+        "11765": 26796,
+        "207152": 25247480
+      },
+      "ram_available_kib": 28197452,
+      "swap_used_kib": 1626624,
+      "swap_out_pages": 477906,
+      "gpu_used_mib": 6818,
+      "gpu_free_mib": 985,
+      "gpu_utilization_percent": 6,
+      "disk_free_bytes": 32061399040,
+      "host_cpu_ticks": [
+        395829,
+        670,
+        86483,
+        40860297,
+        12617,
+        0,
+        2074,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "748KiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 1.529,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 843348,
+      "ollama_rss_kib_by_pid": {
+        "11765": 26796,
+        "207152": 25247480
+      },
+      "ram_available_kib": 27688400,
+      "swap_used_kib": 1626368,
+      "swap_out_pages": 477906,
+      "gpu_used_mib": 6816,
+      "gpu_free_mib": 988,
+      "gpu_utilization_percent": 7,
+      "disk_free_bytes": 32061353984,
+      "host_cpu_ticks": [
+        396038,
+        670,
+        86513,
+        40864333,
+        12617,
+        0,
+        2074,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "748KiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 3.533,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 843348,
+      "ollama_rss_kib_by_pid": {
+        "11765": 26796,
+        "207152": 25247480
+      },
+      "ram_available_kib": 27411996,
+      "swap_used_kib": 1626368,
+      "swap_out_pages": 477906,
+      "gpu_used_mib": 6819,
+      "gpu_free_mib": 985,
+      "gpu_utilization_percent": 8,
+      "disk_free_bytes": 32061390848,
+      "host_cpu_ticks": [
+        396333,
+        670,
+        86557,
+        40869592,
+        12620,
+        0,
+        2074,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "748KiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 5.536,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 843404,
+      "ollama_rss_kib_by_pid": {
+        "11765": 26796,
+        "207152": 25247480
+      },
+      "ram_available_kib": 27001008,
+      "swap_used_kib": 1626368,
+      "swap_out_pages": 477906,
+      "gpu_used_mib": 6815,
+      "gpu_free_mib": 989,
+      "gpu_utilization_percent": 6,
+      "disk_free_bytes": 32061210624,
+      "host_cpu_ticks": [
+        396668,
+        670,
+        86603,
+        40874821,
+        12621,
+        0,
+        2074,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "752KiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 7.54,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 798372,
+      "ollama_rss_kib_by_pid": {
+        "11765": 25764,
+        "207152": 25320044
+      },
+      "ram_available_kib": 27085496,
+      "swap_used_kib": 1672448,
+      "swap_out_pages": 489386,
+      "gpu_used_mib": 6817,
+      "gpu_free_mib": 987,
+      "gpu_utilization_percent": 98,
+      "disk_free_bytes": 32060706816,
+      "host_cpu_ticks": [
+        397192,
+        670,
+        86657,
+        40879846,
+        12621,
+        0,
+        2075,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "752KiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 9.543,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 798736,
+      "ollama_rss_kib_by_pid": {
+        "11765": 25764,
+        "207152": 25320044
+      },
+      "ram_available_kib": 27088684,
+      "swap_used_kib": 1672192,
+      "swap_out_pages": 489386,
+      "gpu_used_mib": 6819,
+      "gpu_free_mib": 985,
+      "gpu_utilization_percent": 97,
+      "disk_free_bytes": 32060706816,
+      "host_cpu_ticks": [
+        397616,
+        670,
+        86678,
+        40884998,
+        12622,
+        0,
+        2075,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "752KiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 11.546,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 798736,
+      "ollama_rss_kib_by_pid": {
+        "11765": 25764,
+        "207152": 25320048
+      },
+      "ram_available_kib": 27092828,
+      "swap_used_kib": 1672192,
+      "swap_out_pages": 489386,
+      "gpu_used_mib": 6818,
+      "gpu_free_mib": 985,
+      "gpu_utilization_percent": 97,
+      "disk_free_bytes": 32060702720,
+      "host_cpu_ticks": [
+        398040,
+        670,
+        86701,
+        40890129,
+        12622,
+        0,
+        2075,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "752KiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 13.548,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 798764,
+      "ollama_rss_kib_by_pid": {
+        "11765": 25764,
+        "207152": 25320048
+      },
+      "ram_available_kib": 27300928,
+      "swap_used_kib": 1672192,
+      "swap_out_pages": 489386,
+      "gpu_used_mib": 6815,
+      "gpu_free_mib": 988,
+      "gpu_utilization_percent": 85,
+      "disk_free_bytes": 32060690432,
+      "host_cpu_ticks": [
+        398500,
+        670,
+        86736,
+        40895244,
+        12623,
+        0,
+        2075,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "752KiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 15.552,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 798768,
+      "ollama_rss_kib_by_pid": {
+        "11765": 25764,
+        "207152": 25320048
+      },
+      "ram_available_kib": 27358780,
+      "swap_used_kib": 1672192,
+      "swap_out_pages": 489386,
+      "gpu_used_mib": 6817,
+      "gpu_free_mib": 987,
+      "gpu_utilization_percent": 98,
+      "disk_free_bytes": 32060612608,
+      "host_cpu_ticks": [
+        398987,
+        670,
+        86759,
+        40900328,
+        12623,
+        0,
+        2076,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "752KiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 17.556,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 798768,
+      "ollama_rss_kib_by_pid": {
+        "11765": 25764,
+        "207152": 25320100
+      },
+      "ram_available_kib": 27348552,
+      "swap_used_kib": 1672192,
+      "swap_out_pages": 489386,
+      "gpu_used_mib": 6817,
+      "gpu_free_mib": 987,
+      "gpu_utilization_percent": 98,
+      "disk_free_bytes": 32060612608,
+      "host_cpu_ticks": [
+        399416,
+        670,
+        86781,
+        40905466,
+        12625,
+        0,
+        2076,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "752KiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 19.558,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 798768,
+      "ollama_rss_kib_by_pid": {
+        "11765": 25764,
+        "207152": 25368864
+      },
+      "ram_available_kib": 27302008,
+      "swap_used_kib": 1672192,
+      "swap_out_pages": 489386,
+      "gpu_used_mib": 6819,
+      "gpu_free_mib": 984,
+      "gpu_utilization_percent": 98,
+      "disk_free_bytes": 32060608512,
+      "host_cpu_ticks": [
+        399822,
+        670,
+        86802,
+        40910640,
+        12625,
+        0,
+        2076,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "752KiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 21.563,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 798768,
+      "ollama_rss_kib_by_pid": {
+        "11765": 25764,
+        "207152": 25420704
+      },
+      "ram_available_kib": 27259916,
+      "swap_used_kib": 1671936,
+      "swap_out_pages": 489386,
+      "gpu_used_mib": 6817,
+      "gpu_free_mib": 987,
+      "gpu_utilization_percent": 26,
+      "disk_free_bytes": 32060604416,
+      "host_cpu_ticks": [
+        400591,
+        670,
+        86824,
+        40915465,
+        12626,
+        0,
+        2077,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "752KiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 23.567,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 798768,
+      "ollama_rss_kib_by_pid": {
+        "11765": 25764,
+        "207152": 25420716
+      },
+      "ram_available_kib": 27241020,
+      "swap_used_kib": 1671936,
+      "swap_out_pages": 489386,
+      "gpu_used_mib": 6820,
+      "gpu_free_mib": 984,
+      "gpu_utilization_percent": 25,
+      "disk_free_bytes": 32060604416,
+      "host_cpu_ticks": [
+        402060,
+        670,
+        86853,
+        40919560,
+        12626,
+        0,
+        2077,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "752KiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 25.572,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 798772,
+      "ollama_rss_kib_by_pid": {
+        "11765": 25764,
+        "207152": 25420728
+      },
+      "ram_available_kib": 27261980,
+      "swap_used_kib": 1671936,
+      "swap_out_pages": 489386,
+      "gpu_used_mib": 6817,
+      "gpu_free_mib": 987,
+      "gpu_utilization_percent": 24,
+      "disk_free_bytes": 32060604416,
+      "host_cpu_ticks": [
+        403532,
+        670,
+        86876,
+        40923670,
+        12626,
+        0,
+        2078,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "752KiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 27.576,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 798772,
+      "ollama_rss_kib_by_pid": {
+        "11765": 25764,
+        "207152": 25420868
+      },
+      "ram_available_kib": 27280124,
+      "swap_used_kib": 1671936,
+      "swap_out_pages": 489386,
+      "gpu_used_mib": 6819,
+      "gpu_free_mib": 984,
+      "gpu_utilization_percent": 26,
+      "disk_free_bytes": 32060604416,
+      "host_cpu_ticks": [
+        405007,
+        670,
+        86904,
+        40927759,
+        12626,
+        0,
+        2079,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "752KiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 29.578,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 798808,
+      "ollama_rss_kib_by_pid": {
+        "11765": 25764,
+        "207152": 25420876
+      },
+      "ram_available_kib": 27271644,
+      "swap_used_kib": 1671936,
+      "swap_out_pages": 489386,
+      "gpu_used_mib": 6817,
+      "gpu_free_mib": 986,
+      "gpu_utilization_percent": 24,
+      "disk_free_bytes": 32060596224,
+      "host_cpu_ticks": [
+        406519,
+        670,
+        86929,
+        40931799,
+        12626,
+        0,
+        2079,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "20.85%",
+        "MemUsage": "764KiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 31.582,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 798812,
+      "ollama_rss_kib_by_pid": {
+        "11765": 25764,
+        "207152": 25420980
+      },
+      "ram_available_kib": 27125736,
+      "swap_used_kib": 1671936,
+      "swap_out_pages": 489386,
+      "gpu_used_mib": 6819,
+      "gpu_free_mib": 984,
+      "gpu_utilization_percent": 7,
+      "disk_free_bytes": 32060592128,
+      "host_cpu_ticks": [
+        407243,
+        670,
+        87003,
+        40936578,
+        12630,
+        0,
+        2080,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "4.539MiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 0.0,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 798812,
+      "ollama_rss_kib_by_pid": {
+        "11765": 25792,
+        "207152": 25519612
+      },
+      "ram_available_kib": 27812812,
+      "swap_used_kib": 1671936,
+      "swap_out_pages": 489386,
+      "gpu_used_mib": 6817,
+      "gpu_free_mib": 986,
+      "gpu_utilization_percent": 8,
+      "disk_free_bytes": 32060985344,
+      "host_cpu_ticks": [
+        407664,
+        670,
+        87042,
+        40940438,
+        12632,
+        0,
+        2080,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "4.574MiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 2.457,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 798812,
+      "ollama_rss_kib_by_pid": {
+        "11765": 25792,
+        "207152": 25519612
+      },
+      "ram_available_kib": 27241340,
+      "swap_used_kib": 1671936,
+      "swap_out_pages": 489386,
+      "gpu_used_mib": 6819,
+      "gpu_free_mib": 984,
+      "gpu_utilization_percent": 7,
+      "disk_free_bytes": 32059645952,
+      "host_cpu_ticks": [
+        408007,
+        670,
+        87094,
+        40946911,
+        12634,
+        0,
+        2080,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "4.574MiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 4.459,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 798812,
+      "ollama_rss_kib_by_pid": {
+        "11765": 25792,
+        "207152": 25519612
+      },
+      "ram_available_kib": 26977632,
+      "swap_used_kib": 1671936,
+      "swap_out_pages": 489386,
+      "gpu_used_mib": 6817,
+      "gpu_free_mib": 987,
+      "gpu_utilization_percent": 6,
+      "disk_free_bytes": 32061026304,
+      "host_cpu_ticks": [
+        408314,
+        670,
+        87135,
+        40952146,
+        12636,
+        0,
+        2081,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "2.71%",
+        "MemUsage": "4.574MiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 6.463,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 741612,
+      "ollama_rss_kib_by_pid": {
+        "11765": 24140,
+        "207152": 25374140
+      },
+      "ram_available_kib": 26926588,
+      "swap_used_kib": 1732864,
+      "swap_out_pages": 504733,
+      "gpu_used_mib": 6820,
+      "gpu_free_mib": 984,
+      "gpu_utilization_percent": 7,
+      "disk_free_bytes": 32060514304,
+      "host_cpu_ticks": [
+        408790,
+        670,
+        87217,
+        40957213,
+        12637,
+        0,
+        2081,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "4.574MiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 8.467,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 741612,
+      "ollama_rss_kib_by_pid": {
+        "11765": 24140,
+        "207152": 25374140
+      },
+      "ram_available_kib": 27026264,
+      "swap_used_kib": 1732864,
+      "swap_out_pages": 504733,
+      "gpu_used_mib": 6817,
+      "gpu_free_mib": 987,
+      "gpu_utilization_percent": 79,
+      "disk_free_bytes": 32060510208,
+      "host_cpu_ticks": [
+        409076,
+        670,
+        87248,
+        40962488,
+        12638,
+        0,
+        2081,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "4.574MiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 10.473,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 741612,
+      "ollama_rss_kib_by_pid": {
+        "11765": 24140,
+        "207152": 25424492
+      },
+      "ram_available_kib": 26980936,
+      "swap_used_kib": 1732864,
+      "swap_out_pages": 504733,
+      "gpu_used_mib": 6820,
+      "gpu_free_mib": 984,
+      "gpu_utilization_percent": 24,
+      "disk_free_bytes": 32060502016,
+      "host_cpu_ticks": [
+        410437,
+        670,
+        87278,
+        40966717,
+        12638,
+        0,
+        2081,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "4.574MiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 12.478,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 741612,
+      "ollama_rss_kib_by_pid": {
+        "11765": 24140,
+        "207152": 25424492
+      },
+      "ram_available_kib": 27012476,
+      "swap_used_kib": 1732864,
+      "swap_out_pages": 504733,
+      "gpu_used_mib": 6814,
+      "gpu_free_mib": 989,
+      "gpu_utilization_percent": 31,
+      "disk_free_bytes": 32060502016,
+      "host_cpu_ticks": [
+        411920,
+        670,
+        87302,
+        40970811,
+        12638,
+        0,
+        2082,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "4.574MiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 14.48,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 741612,
+      "ollama_rss_kib_by_pid": {
+        "11765": 24140,
+        "207152": 25424492
+      },
+      "ram_available_kib": 27282304,
+      "swap_used_kib": 1732864,
+      "swap_out_pages": 504733,
+      "gpu_used_mib": 6818,
+      "gpu_free_mib": 986,
+      "gpu_utilization_percent": 29,
+      "disk_free_bytes": 32060252160,
+      "host_cpu_ticks": [
+        413516,
+        670,
+        87338,
+        40974754,
+        12639,
+        0,
+        2084,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "4.574MiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 16.483,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 741620,
+      "ollama_rss_kib_by_pid": {
+        "11765": 24140,
+        "207152": 25424492
+      },
+      "ram_available_kib": 27302808,
+      "swap_used_kib": 1732864,
+      "swap_out_pages": 504733,
+      "gpu_used_mib": 6815,
+      "gpu_free_mib": 988,
+      "gpu_utilization_percent": 25,
+      "disk_free_bytes": 32060248064,
+      "host_cpu_ticks": [
+        415046,
+        670,
+        87364,
+        40978797,
+        12640,
+        0,
+        2085,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "4.574MiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 18.486,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 741664,
+      "ollama_rss_kib_by_pid": {
+        "11765": 24140,
+        "207152": 25424496
+      },
+      "ram_available_kib": 27295964,
+      "swap_used_kib": 1732864,
+      "swap_out_pages": 504733,
+      "gpu_used_mib": 6817,
+      "gpu_free_mib": 987,
+      "gpu_utilization_percent": 26,
+      "disk_free_bytes": 32060248064,
+      "host_cpu_ticks": [
+        416515,
+        670,
+        87386,
+        40982898,
+        12640,
+        0,
+        2086,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "37.30%",
+        "MemUsage": "5.844MiB / 1GiB",
+        "PIDs": "2"
+      }
+    },
+    {
+      "elapsed_seconds": 20.488,
+      "gateway_pid": 60469,
+      "gateway_rss_kib": 741664,
+      "ollama_rss_kib_by_pid": {
+        "11765": 24236,
+        "207152": 25523080
+      },
+      "ram_available_kib": 27131200,
+      "swap_used_kib": 1732864,
+      "swap_out_pages": 504733,
+      "gpu_used_mib": 6814,
+      "gpu_free_mib": 990,
+      "gpu_utilization_percent": 12,
+      "disk_free_bytes": 32060235776,
+      "host_cpu_ticks": [
+        417144,
+        670,
+        87473,
+        40987741,
+        12644,
+        0,
+        2086,
+        0
+      ],
+      "docker_stats": {
+        "CPUPerc": "0.00%",
+        "MemUsage": "5.566MiB / 1GiB",
+        "PIDs": "2"
+      }
+    }
+  ],
+  "pre_generation_isolation": {
+    "checks": {
+      "exact_image": true,
+      "network_none": true,
+      "readonly_root": true,
+      "not_privileged": true,
+      "workspace_and_empty_skill_binds_only": true,
+      "no_added_capabilities": true,
+      "no_host_namespaces": true,
+      "no_device_passthrough": true,
+      "no_host_ports": true,
+      "no_credential_environment_keys": true,
+      "cpu_limit": true,
+      "memory_limit": true,
+      "pid_limit": true
+    },
+    "settings": {
+      "NetworkMode": "none",
+      "ReadonlyRootfs": true,
+      "Privileged": false,
+      "NanoCpus": 2000000000,
+      "Memory": 1073741824,
+      "MemorySwap": 1073741824,
+      "PidsLimit": 256,
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "User": "0:0"
+    },
+    "mounts": [
+      {
+        "Type": "bind",
+        "Source": "/home/matisse/.local/share/asrlab-openclaw/phase05/smoke.vLHe4BXn/workspace",
+        "Destination": "/workspace",
+        "Mode": "z",
+        "RW": true,
+        "Propagation": "rprivate"
+      },
+      {
+        "Type": "bind",
+        "Source": "/home/matisse/.local/share/asrlab-openclaw/phase05/smoke.vLHe4BXn/workspace/.agents",
+        "Destination": "/workspace/.agents",
+        "Mode": "z",
+        "RW": true,
+        "Propagation": "rprivate"
+      },
+      {
+        "Type": "bind",
+        "Source": "/home/matisse/.local/share/asrlab-openclaw/phase05/smoke.vLHe4BXn/workspace/.openclaw",
+        "Destination": "/workspace/.openclaw",
+        "Mode": "z",
+        "RW": true,
+        "Propagation": "rprivate"
+      },
+      {
+        "Type": "bind",
+        "Source": "/home/matisse/.local/share/asrlab-openclaw/phase05/smoke.vLHe4BXn/workspace/skills",
+        "Destination": "/workspace/skills",
+        "Mode": "ro,z",
+        "RW": false,
+        "Propagation": "rprivate"
+      },
+      {
+        "Type": "bind",
+        "Source": "/home/matisse/.local/share/asrlab-openclaw/phase05/smoke.vLHe4BXn/workspace/.agents/skills",
+        "Destination": "/workspace/.agents/skills",
+        "Mode": "ro,z",
+        "RW": false,
+        "Propagation": "rprivate"
+      },
+      {
+        "Type": "bind",
+        "Source": "/home/matisse/.local/share/asrlab-openclaw/phase05/smoke.vLHe4BXn/workspace/.openclaw/sandbox-skills",
+        "Destination": "/workspace/.openclaw/sandbox-skills",
+        "Mode": "z",
+        "RW": true,
+        "Propagation": "rprivate"
+      },
+      {
+        "Type": "bind",
+        "Source": "/home/matisse/.local/share/asrlab-openclaw/phase05/smoke.vLHe4BXn/state/sandbox/skills-workspaces/workspace-33bad73dc72174ca3c0ba504bc8b2027/.openclaw/sandbox-skills/skills",
+        "Destination": "/workspace/.openclaw/sandbox-skills/skills",
+        "Mode": "ro,z",
+        "RW": false,
+        "Propagation": "rprivate"
+      }
+    ],
+    "container_id": "42da9eaa5bf9de781fca4c038c477e4677417b5948de4862afcef5821fc0369e",
+    "container_image_id": "sha256:cc1ccaf8acc36904bf62587103c8b6f9a024ec1b2911ac60a57b099bccd698cb",
+    "runtime": {
+      "checks": {
+        "workspace_read": true,
+        "workspace_write": true,
+        "python": true,
+        "outside_write_rejected": true,
+        "host_dummy_absent": true,
+        "only_loopback_interface": true,
+        "network_rejected": true,
+        "expected_container_uid": true,
+        "root_maps_to_normal_host_uid": true,
+        "no_effective_caps": true,
+        "no_new_privileges": true,
+        "seccomp_filter": true,
+        "docker_sockets_absent": true,
+        "cpu_limit": true,
+        "memory_limit": true,
+        "swap_limit": true,
+        "pid_limit": true
+      },
+      "kernel_cgroup_limits": {
+        "cpu.max": "200000 100000",
+        "memory.max": "1073741824",
+        "memory.swap.max": "0",
+        "pids.max": "256"
+      },
+      "container_uid": 0,
+      "uid_map": [
+        [
+          0,
+          1000,
+          1
+        ],
+        [
+          1,
+          100000,
+          65536
+        ]
+      ],
+      "python_version": "3.13.5"
+    },
+    "runtime_exit_code": 0
+  },
+  "agent_runs": [
+    {
+      "ok": true,
+      "status": "ok",
+      "provider": "ollama",
+      "model": "nemotron-3.5-lightning:30b-a3b-q4_K_M",
+      "usage": {
+        "usageReport": {
+          "state": "available"
+        },
+        "input": 3687,
+        "output": 388,
+        "cacheRead": 4038,
+        "cacheWrite": 0,
+        "total": 8113,
+        "cost": {
+          "total": 0
+        }
+      },
+      "assistantTurns": 2,
+      "toolSummary": {
+        "calls": 1,
+        "tools": [
+          "write"
+        ],
+        "failures": 0
+      },
+      "codeModeEngaged": false,
+      "file": "calculator.py",
+      "agent_exit_code": 0,
+      "seconds": 33.08539285999905,
+      "session_id": "e4f7bb16-b0b9-4a96-9755-3f2651e1c173"
+    },
+    {
+      "ok": true,
+      "status": "ok",
+      "provider": "ollama",
+      "model": "nemotron-3.5-lightning:30b-a3b-q4_K_M",
+      "usage": {
+        "usageReport": {
+          "state": "available"
+        },
+        "input": 533,
+        "output": 411,
+        "cacheRead": 7192,
+        "cacheWrite": 0,
+        "total": 8136,
+        "cost": {
+          "total": 0
+        }
+      },
+      "assistantTurns": 2,
+      "toolSummary": {
+        "calls": 1,
+        "tools": [
+          "write"
+        ],
+        "failures": 0
+      },
+      "codeModeEngaged": false,
+      "file": "test_calculator.py",
+      "agent_exit_code": 0,
+      "seconds": 21.990645103000134,
+      "session_id": "457ea41a-a8ed-48e4-8688-d150b85a88a7"
+    }
+  ],
+  "ollama_server_pid": 11765,
+  "wall_seconds": 55.17170041800091,
+  "runtime": {
+    "name": "nemotron-3.5-lightning:30b-a3b-q4_K_M",
+    "digest": "e7a64ff15fb174c42b4f463e5c888c4f2c7b9cabf9e8d65a1c0874405426c1b2",
+    "size": 6849885631,
+    "size_vram": 6371514775,
+    "context_length": 16384
+  },
+  "files": {
+    "calculator.py": "c762ce50b66b136d06c8e789f3b04abad40776c2d42af341988b439a9c04f88b",
+    "test_calculator.py": "3615cc8798e8e0ddd3b02c8c294d0d54b029f57d53e2a780d6fd3efb6484a2c6"
+  },
+  "independent_unittest_exit_code": 0,
+  "generated_unittest_exit_code": 0,
+  "review_receipt": "logs/phase-05-reviewed-tests.json"
+}

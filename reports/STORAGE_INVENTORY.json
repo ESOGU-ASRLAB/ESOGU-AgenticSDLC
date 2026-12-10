@@ -1,0 +1,178 @@
+{
+  "observed_at": "2026-12-02T19:23:22+03:00",
+  "status": "PASS",
+  "scope": "Block topology and mounted filesystem usage only. No private file contents inspected.",
+  "internal": {
+    "device": {
+      "name": "nvme0n1",
+      "path": "/dev/nvme0n1",
+      "type": "disk",
+      "size": 1000204886016,
+      "tran": "nvme",
+      "rm": false,
+      "hotplug": false,
+      "ro": false,
+      "fstype": null,
+      "uuid": null,
+      "mountpoints": [
+        null
+      ],
+      "model": "CT1000P3PSSD8",
+      "children": [
+        {
+          "name": "nvme0n1p1",
+          "path": "/dev/nvme0n1p1",
+          "type": "part",
+          "size": 104857600,
+          "tran": "nvme",
+          "rm": false,
+          "hotplug": false,
+          "ro": false,
+          "fstype": "vfat",
+          "uuid": "C40E-2BD8",
+          "mountpoints": [
+            "/boot/efi"
+          ],
+          "model": null
+        },
+        {
+          "name": "nvme0n1p2",
+          "path": "/dev/nvme0n1p2",
+          "type": "part",
+          "size": 16777216,
+          "tran": "nvme",
+          "rm": false,
+          "hotplug": false,
+          "ro": false,
+          "fstype": null,
+          "uuid": null,
+          "mountpoints": [
+            null
+          ],
+          "model": null
+        },
+        {
+          "name": "nvme0n1p3",
+          "path": "/dev/nvme0n1p3",
+          "type": "part",
+          "size": 891250802688,
+          "tran": "nvme",
+          "rm": false,
+          "hotplug": false,
+          "ro": false,
+          "fstype": "ntfs",
+          "uuid": "4A680FB6680FA035",
+          "mountpoints": [
+            null
+          ],
+          "model": null
+        },
+        {
+          "name": "nvme0n1p4",
+          "path": "/dev/nvme0n1p4",
+          "type": "part",
+          "size": 781189120,
+          "tran": "nvme",
+          "rm": false,
+          "hotplug": false,
+          "ro": false,
+          "fstype": "ntfs",
+          "uuid": "10BCB3F4BCB3D308",
+          "mountpoints": [
+            null
+          ],
+          "model": null
+        },
+        {
+          "name": "nvme0n1p5",
+          "path": "/dev/nvme0n1p5",
+          "type": "part",
+          "size": 107374182400,
+          "tran": "nvme",
+          "rm": false,
+          "hotplug": false,
+          "ro": false,
+          "fstype": "ext4",
+          "uuid": "7afa5445-ca86-4b63-a205-0174f2405361",
+          "mountpoints": [
+            "/"
+          ],
+          "model": null
+        }
+      ]
+    },
+    "root_filesystem": {
+      "type": "ext4",
+      "mount_point": "/",
+      "available_bytes_at_preflight": 33029730304,
+      "filesystem_capacity_bytes": 105089261568
+    },
+    "minimum_reserve_bytes": 16106127360
+  },
+  "external": {
+    "device": {
+      "name": "sda",
+      "path": "/dev/sda",
+      "type": "disk",
+      "size": 1000170586112,
+      "tran": "usb",
+      "rm": false,
+      "hotplug": true,
+      "ro": false,
+      "fstype": null,
+      "uuid": null,
+      "mountpoints": [
+        null
+      ],
+      "model": "Elements 2621",
+      "children": [
+        {
+          "name": "sda1",
+          "path": "/dev/sda1",
+          "type": "part",
+          "size": 1000168488960,
+          "tran": null,
+          "rm": false,
+          "hotplug": true,
+          "ro": false,
+          "fstype": "ntfs",
+          "uuid": "F01A12D61A1299A4",
+          "mountpoints": [
+            "/media/matisse/New Volume"
+          ],
+          "model": null
+        }
+      ]
+    },
+    "uuid": "F01A12D61A1299A4",
+    "mount_point": "/media/matisse/New Volume",
+    "mount_driver": "ntfs3",
+    "filesystem": "ntfs",
+    "mount_options": [
+      "rw",
+      "nosuid",
+      "nodev",
+      "relatime",
+      "uid=1000",
+      "gid=1000",
+      "windows_names",
+      "iocharset=utf8"
+    ],
+    "available_bytes": 999859277824,
+    "filesystem_used_bytes": 309207040,
+    "usb_vendor_product": "1058:2621",
+    "negotiated_link_mbps": 5000,
+    "usb_driver": "usb-storage",
+    "mount_owner": "matisse:matisse",
+    "mount_mode": "0777",
+    "normal_user_permissions": [
+      "read",
+      "write",
+      "search"
+    ],
+    "archive_directory": "/media/matisse/New Volume/ASRLab-Archive",
+    "archive_directory_mode": "0700",
+    "existing_data": "Filesystem already in use. Capacity/usage metadata only.",
+    "evidence": "logs/phase-05-preflight.log"
+  }
+}
