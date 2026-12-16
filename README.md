@@ -6,6 +6,42 @@ ASRLab Studio is a fully local, offline-capable autonomous multi-agent software 
 
 ---
 
+## Application Screenshots
+
+The unified **ASRLab Studio** web interface (`dashboard/`, bound strictly to `http://127.0.0.1:19001`) combines live multi-agent orchestration (**Workspace**) and 24-hour stability observability (**Endurance Monitor**) in a single dark enterprise console. The captures below show the current `dashboard/` UI rendered with representative workflow and workstation telemetry.
+
+### Engineering Workspace & Virtual Office (`/#workspace`)
+
+Live multi-agent Operations Floor showing all eight SDLC roles across operational zones, active local model HUD, per-role status cards, host CPU/RAM/GPU/VRAM and 15 GiB disk reserve telemetry, and project intake/control actions.
+
+![ASRLab Studio Engineering Workspace and Virtual Office](docs/screenshots/01-workspace-virtual-office.png)
+
+### Autonomous SDLC Workflow & Execution History
+
+Deterministic 9-stage handoff pipeline (`Orchestrator` through `Release Approval`) with `Policy validated` badges, turn/repair counts, stage validation summaries, and UTC execution audit history.
+
+![ASRLab Studio SDLC Workflow and Execution History](docs/screenshots/02-workflow-stage-handoffs.png)
+
+### Artifact Handoff Inspector & Independent Sandbox Verification
+
+Cryptographic handoff modal inspecting SHA-256 file manifests, unified code diffs against the intake baseline, file previews, independent rootless Docker sandbox test receipts (`--network=none`), and downloadable project deliverables.
+
+![ASRLab Studio Developer Handoff Inspector and Sandbox Verification](docs/screenshots/03-handoff-inspector-verification.png)
+
+### Endurance Monitor — 24-Hour Telemetry & Resource Charts (`/#endurance`)
+
+Read-only stability dashboard tracking active and historical 24-hour endurance runs with progress and TRT/UTC timestamps, live active-workload HUD, reliability KPIs (tokens, requests, SQLite integrity, OOM/orphan checks), and SVG history charts for compute, memory, thermals, and storage headroom.
+
+![ASRLab Studio Endurance Monitor Telemetry and Resource Charts](docs/screenshots/04-endurance-monitor-telemetry.png)
+
+### Endurance Monitor — Persistent Services, Workloads & Event Log
+
+Continuous availability monitoring across all seven persistent services and loopback endpoints, scheduled autonomous workload progress with 9-stage indicators and one-click Workspace navigation, live endurance event log, and final report exports.
+
+![ASRLab Studio Endurance Monitor Services and Scheduled Workloads](docs/screenshots/05-endurance-services-workloads.png)
+
+---
+
 ## 1. Architecture
 
 | Layer | Component | Key Paths | Binding / Scope |

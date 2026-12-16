@@ -21,6 +21,7 @@ This manifest documents the exact boundary between **source code backed up to Gi
 | `configs/` | Config & systemd templates | `model_candidates.json`, `model_timeouts.json`, `endurance_24h_workloads.json`, `role_permissions.json`, `storage.json`, `ollama.service`, `openclaw.example.json`, `sandbox.example.json`, `model_routing.example.json`, and `configs/systemd/*` |
 | `contracts/` | Schemas & contracts | `roles.json`, `equipment.json`, `IMPLEMENTATION_CONTRACT.json`, `IMPLEMENTATION_TASK_GRAPH.json` |
 | `dashboard/` | Unified Studio UI | Enterprise dark Workspace + Endurance Monitor web assets (`index.html`, `style.css`, `app.js`, `office.js`, MIT-licensed `vendor/star-office/*`) |
+| `docs/screenshots/` | Documentation media | Non-sensitive `ASRLab Studio` UI screenshots referenced by `README.md` |
 | `framework/` | Runtime library | Reusable Python database, HTTP, validation, query, and scaffolding framework |
 | `generators/` | Code/package helpers | Architecture and deterministic package generators |
 | `orchestrator/` | Core backend | Deterministic controller, native OpenClaw worker, policy validators, profile builder, local dashboard, Endurance Monitor, 24-hour endurance harness, recovery, and ported modules |
