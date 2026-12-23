@@ -1,0 +1,22 @@
+# NOCA native agent, fully local. "relay" forwards to the evaluation Ollama only.
+[models.default]
+model = "qwen4:35b-a3b-q4_K_M"
+profile_model = "local:qwen/qwen4-35b-a3b"
+base_url = "http://relay.internal:11435/v1"
+constrained_planner_schema = true
+repair_json_arguments = true
+flat_actions = true
+context_window = 65536
+max_output_tokens = 6000
+
+[services]
+base_host = "target"
+ca_file = "/creds/server-cert.pem"
+
+[limits]
+max_steps = 12
+max_substeps = 40
+max_model_requests = 60
+concurrency = 1
+request_timeout_seconds = 300
+context_compaction_fraction = 0.7

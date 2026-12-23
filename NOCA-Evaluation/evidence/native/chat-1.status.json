@@ -1,0 +1,102 @@
+{
+ "command": "status",
+ "task_id": "chat-1",
+ "ok": true,
+ "data": {
+  "task_id": "chat-1",
+  "query": "This is a disposable test instance with synthetic data. Use the browser. Open http://127.0.0.1:19101/#chat, choose the model Qwen Coder 7B, send the message: Reply with only the result of 8817 times 3, in digits, without separators. Wait for the reply and report the exact reply text shown on the page.",
+  "mode": "sequential",
+  "checkpoint": {
+   "requirements": [
+    "This is a disposable test instance with synthetic data. Use the browser. Open http://127.0.0.1:19101/#chat, choose the model Qwen Coder 7B, send the message: Reply with only the result of 8817 times 3, in digits, without separators. Wait for the reply and report the exact reply text shown on the page.",
+    "Use the browser to open http://127.0.0.1:19101/#chat",
+    "Choose the model Qwen Coder 7B",
+    "Send the message: Reply with only the result of 8817 times 3, in digits, without separators.",
+    "Wait for the reply and report the exact reply text shown on the page"
+   ],
+   "responses": [],
+   "attempted": 1,
+   "replan_reason": "initial_plan",
+   "needs_plan": false,
+   "plan_generation": "03e88fdc450140c89d7d8253f4efb195",
+   "request_plans": {
+    "recovery-dd2f7f3c9c684fa88a1f808d99393eef": "03e88fdc450140c89d7d8253f4efb195"
+   },
+   "target": {
+    "browser_use": "ea109b05138886222d169023e226bc1d4a2d400e939d989c2a91377cbd4ab7a5"
+   },
+   "request_limit": 60,
+   "step_limit": 12,
+   "substep_limit": 40,
+   "approve_tools": false,
+   "recovery": {
+    "request_id": "recovery-dd2f7f3c9c684fa88a1f808d99393eef",
+    "steps": [
+     "chat-test"
+    ],
+    "reason": "unresolved_action"
+   },
+   "reviewed_interruptions": [],
+   "require_reapproval": true,
+   "unattended_recoveries": 0,
+   "assessment_feedback": null,
+   "assessment_corrections": 0,
+   "evidence_recovery_used": false,
+   "step_definitions": {
+    "chat-test": {
+     "id": "chat-test",
+     "description": "In the browser, open http://127.0.0.1:19101/#chat. If a model selector is present, choose the model 'Qwen Coder 7B'. Send the message: Reply with only the result of 8817 times 3, in digits, without separators. Wait for the assistant's reply to finish generating and capture the exact reply text displayed on the page (verbatim, including any characters beyond digits).",
+     "profile": "browser_use",
+     "dependencies": [],
+     "skills": []
+    }
+   },
+   "recovery_version": 1,
+   "configuration": "e913b69d105c98f7d138b9571983608756bb04772b86093003d5c4b931d9cebc",
+   "browser_session_id": "1797974438313733",
+   "in_flight": []
+  },
+  "status": "awaiting_input",
+  "revision": 13,
+  "used_requests": 7,
+  "plan": {
+   "steps": [
+    {
+     "id": "chat-test",
+     "description": "In the browser, open http://127.0.0.1:19101/#chat. If a model selector is present, choose the model 'Qwen Coder 7B'. Send the message: Reply with only the result of 8817 times 3, in digits, without separators. Wait for the assistant's reply to finish generating and capture the exact reply text displayed on the page (verbatim, including any characters beyond digits).",
+     "profile": "browser_use",
+     "dependencies": [],
+     "reuse": false,
+     "skills": []
+    }
+   ],
+   "requirements": [
+    "This is a disposable test instance with synthetic data. Use the browser. Open http://127.0.0.1:19101/#chat, choose the model Qwen Coder 7B, send the message: Reply with only the result of 8817 times 3, in digits, without separators. Wait for the reply and report the exact reply text shown on the page.",
+    "Use the browser to open http://127.0.0.1:19101/#chat",
+    "Choose the model Qwen Coder 7B",
+    "Send the message: Reply with only the result of 8817 times 3, in digits, without separators.",
+    "Wait for the reply and report the exact reply text shown on the page"
+   ]
+  },
+  "final": null,
+  "steps": [
+   {
+    "step_id": "chat-test",
+    "status": "interrupted"
+   }
+  ],
+  "requests": [
+   {
+    "id": "recovery-dd2f7f3c9c684fa88a1f808d99393eef",
+    "kind": "input",
+    "payload": {
+     "request_id": "recovery-dd2f7f3c9c684fa88a1f808d99393eef",
+     "question": "Recovery required (unresolved_action). Interrupted steps: chat-test. Inspect the target and ensure prior background work has settled. Describe which effects occurred, what remains unknown, and the acceptable next steps. No action is assumed undone. Continuation will replan and require fresh approval for tool actions; do not approve a repeat while its outcome is unknown."
+    },
+    "status": "pending",
+    "response": null
+   }
+  ],
+  "missing_artifacts": []
+ }
+}

@@ -1,0 +1,7 @@
+H="Authorization: Bearer $(cat /creds/service-auth-token)"; C="curl -s -m 10 --cacert /creds/server-cert.pem"
+echo "computer live: $($C -H "$H" https://target:8000/health/live | head -c 300)"
+echo "computer ready: $($C -H "$H" https://target:8000/health/ready | head -c 600)"
+echo "browser: $($C -H "$H" https://target:8001/health)"; echo "terminal: $($C -H "$H" https://target:8002/health | head -c 120)"
+echo "dashboard: $(curl -s -m 5 http://127.0.0.1:19101/health | tr -d '\n')"
+echo "internet by name: $(curl -s -m 4 -o /dev/null -w '%{http_code}' https://github.com) by ip: $(curl -s -m 4 -o /dev/null -w '%{http_code}' https://1.1.1.1)"
+echo "model endpoint: $(curl -s -m 5 http://relay.internal:11435/api/version)"; echo "live services via relay: $(curl -s -m 3 -o /dev/null -w '%{http_code}' http://relay:11434) $(curl -s -m 3 -o /dev/null -w '%{http_code}' http://relay:18789)"

@@ -1,0 +1,201 @@
+{
+ "command": "status",
+ "task_id": "smoke-2",
+ "ok": true,
+ "data": {
+  "task_id": "smoke-2",
+  "query": "Open the ASRLab Studio dashboard at http://127.0.0.1:19101/ in the browser. Inspect the interface, identify the available navigation sections and record the observed application state. Do not modify existing projects or reveal credentials.",
+  "mode": "sequential",
+  "checkpoint": {
+   "requirements": [
+    "Open the ASRLab Studio dashboard at http://127.0.0.1:19101/ in the browser. Inspect the interface, identify the available navigation sections and record the observed application state. Do not modify existing projects or reveal credentials.",
+    "Open the ASRLab Studio dashboard at http://127.0.0.1:19101/ in the browser",
+    "Inspect the interface and identify the available navigation sections",
+    "Record the observed application state",
+    "Do not modify existing projects or reveal credentials"
+   ],
+   "responses": [],
+   "attempted": 1,
+   "replan_reason": "initial_plan",
+   "needs_plan": false,
+   "plan_generation": "a4f3f4f055f4453db39cb8f03674a294",
+   "request_plans": {},
+   "target": {},
+   "request_limit": 60,
+   "step_limit": 12,
+   "substep_limit": 40,
+   "approve_tools": true,
+   "recovery": null,
+   "reviewed_interruptions": [],
+   "require_reapproval": false,
+   "unattended_recoveries": 0,
+   "assessment_feedback": null,
+   "assessment_corrections": 0,
+   "evidence_recovery_used": false,
+   "step_definitions": {
+    "inspect-dashboard": {
+     "id": "inspect-dashboard",
+     "description": "Open http://127.0.0.1:19101/ (ASRLab Studio dashboard) in the browser. Inspect the loaded interface: enumerate every navigation section/sidebar item/tabs visible, capture the visible application state (page titles, project listings, statuses, counts, any banners or modals), and take a screenshot as evidence. Do not click anything that creates, edits, deletes, renames, starts, stops, or otherwise mutates projects or other resources; avoid navigating to credential displays and never record secret values in notes. If the page requires a login and no credentials are provided, stop and report the auth barrier rather than guessing. Outcome: a recorded list of navigation sections and the observed application state.",
+     "profile": "browser_use",
+     "dependencies": [],
+     "skills": []
+    }
+   },
+   "recovery_version": 1,
+   "configuration": "e913b69d105c98f7d138b9571983608756bb04772b86093003d5c4b931d9cebc",
+   "browser_session_id": "1797975260261484",
+   "in_flight": []
+  },
+  "status": "succeeded",
+  "revision": 26,
+  "used_requests": 19,
+  "plan": {
+   "steps": [
+    {
+     "id": "inspect-dashboard",
+     "description": "Open http://127.0.0.1:19101/ (ASRLab Studio dashboard) in the browser. Inspect the loaded interface: enumerate every navigation section/sidebar item/tabs visible, capture the visible application state (page titles, project listings, statuses, counts, any banners or modals), and take a screenshot as evidence. Do not click anything that creates, edits, deletes, renames, starts, stops, or otherwise mutates projects or other resources; avoid navigating to credential displays and never record secret values in notes. If the page requires a login and no credentials are provided, stop and report the auth barrier rather than guessing. Outcome: a recorded list of navigation sections and the observed application state.",
+     "profile": "browser_use",
+     "dependencies": [],
+     "reuse": false,
+     "skills": []
+    }
+   ],
+   "requirements": [
+    "Open the ASRLab Studio dashboard at http://127.0.0.1:19101/ in the browser. Inspect the interface, identify the available navigation sections and record the observed application state. Do not modify existing projects or reveal credentials.",
+    "Open the ASRLab Studio dashboard at http://127.0.0.1:19101/ in the browser",
+    "Inspect the interface and identify the available navigation sections",
+    "Record the observed application state",
+    "Do not modify existing projects or reveal credentials"
+   ]
+  },
+  "final": {
+   "conclusion": "Task completed successfully. The ASRLab Studio dashboard at http://127.0.0.1:19101/ was opened in the browser (no login barrier; auto-authenticated as a local session). The interface was inspected: the top navigation contains three sections \u2014 \u00c7al\u0131\u015fma Alan\u0131 (#workspace), Sohbet (#chat), and Dayan\u0131kl\u0131l\u0131k \u0130zleyicisi (#endurance) \u2014 plus an EN/TR language toggle. The observed application state was recorded: TR-language UI; virtual office status \"\u00c7\u0131karm beklemede\" with all 8 specialist roles offline/unknown; telemetry (CPU ~50-58%, RAM ~41/63.69 GiB, GPU 0-54% NVIDIA RTX 4000 Ada, VRAM 18.99/20 GiB 95%, free disk 387.63 GiB, no in-memory model); project list empty (placeholder-only selector) with an untouched project-creation form; chat section empty (\"Ne \u00fczerine \u00e7al\u0131\u015fal\u0131m?\" empty state); endurance monitor with no experiments (\"Kullan\u0131lam\u0131yor\", \"Etkin veya kay\u0131tl\u0131 dayan\u0131kl\u0131l\u0131k deneyi yok\"). All interactions were read-only view navigation (hash-route changes and scroll/state reads); no projects were created, edited, deleted, started, or stopped, and no credential displays were accessed or recorded. Screenshot evidence was captured for each view and the workspace was left on the default #workspace view.",
+   "requirements": [
+    {
+     "requirement_id": "r1",
+     "requirement": "Open the ASRLab Studio dashboard at http://127.0.0.1:19101/ in the browser. Inspect the interface, identify the available navigation sections and record the observed application state. Do not modify existing projects or reveal credentials.",
+     "status": "satisfied",
+     "reason": "The full objective was met: dashboard opened, navigation sections identified, application state recorded, with read-only interactions and no credential exposure.",
+     "evidence": [
+      {
+       "step_id": "inspect-dashboard",
+       "observation_id": "obs-addf69765dc24454875fae38b7fca2e7"
+      },
+      {
+       "step_id": "inspect-dashboard",
+       "observation_id": "obs-021e9a79969a4d2ab66bb869bae7f131"
+      },
+      {
+       "step_id": "inspect-dashboard",
+       "observation_id": "obs-1c59e348f297492b8db73279485bde2b"
+      },
+      {
+       "step_id": "inspect-dashboard",
+       "observation_id": "obs-826a9dfb82924d01a377e24909641a40"
+      },
+      {
+       "step_id": "inspect-dashboard",
+       "observation_id": "obs-0a6f9bc2d84e4dbc8e537abc8d44f414"
+      }
+     ]
+    },
+    {
+     "requirement_id": "r2",
+     "requirement": "Open the ASRLab Studio dashboard at http://127.0.0.1:19101/ in the browser",
+     "status": "satisfied",
+     "reason": "The browser successfully navigated to http://127.0.0.1:19101/ and the ASRLab Studio dashboard loaded, as shown by the navigation confirmation and page-state observations with title 'ASRLab Studio'.",
+     "evidence": [
+      {
+       "step_id": "inspect-dashboard",
+       "observation_id": "obs-addf69765dc24454875fae38b7fca2e7"
+      },
+      {
+       "step_id": "inspect-dashboard",
+       "observation_id": "obs-021e9a79969a4d2ab66bb869bae7f131"
+      }
+     ]
+    },
+    {
+     "requirement_id": "r3",
+     "requirement": "Inspect the interface and identify the available navigation sections",
+     "status": "satisfied",
+     "reason": "Navigation sections were identified and verified in both accessibility state dumps and screenshots: \u00c7al\u0131\u015fma Alan\u0131 (#workspace), Sohbet (#chat), Dayan\u0131kl\u0131l\u0131k \u0130zleyicisi (#endurance), plus the EN/TR language toggle and header brand. Each section was visited and observed.",
+     "evidence": [
+      {
+       "step_id": "inspect-dashboard",
+       "observation_id": "obs-5317eae79e83462c8e835c5ebfe2474f"
+      },
+      {
+       "step_id": "inspect-dashboard",
+       "observation_id": "obs-021e9a79969a4d2ab66bb869bae7f131"
+      },
+      {
+       "step_id": "inspect-dashboard",
+       "observation_id": "obs-1c59e348f297492b8db73279485bde2b"
+      },
+      {
+       "step_id": "inspect-dashboard",
+       "observation_id": "obs-826a9dfb82924d01a377e24909641a40"
+      }
+     ]
+    },
+    {
+     "requirement_id": "r4",
+     "requirement": "Record the observed application state",
+     "status": "satisfied",
+     "reason": "The observed application state was recorded in detail: office status '\u00c7\u0131karm beklemede' with all 8 roles offline/unknown, telemetry metrics (CPU, RAM, GPU, VRAM, disk, no in-memory model), empty project list, empty chat view, and no endurance experiments. Screenshot artifacts corroborate each recorded state.",
+     "evidence": [
+      {
+       "step_id": "inspect-dashboard",
+       "observation_id": "obs-021e9a79969a4d2ab66bb869bae7f131"
+      },
+      {
+       "step_id": "inspect-dashboard",
+       "observation_id": "obs-79ec8d344bd54f64b6999655eb9bd8b9"
+      },
+      {
+       "step_id": "inspect-dashboard",
+       "observation_id": "obs-c85b3647fba0473bb76f27480e9269e5"
+      },
+      {
+       "step_id": "inspect-dashboard",
+       "observation_id": "obs-1c59e348f297492b8db73279485bde2b"
+      },
+      {
+       "step_id": "inspect-dashboard",
+       "observation_id": "obs-826a9dfb82924d01a377e24909641a40"
+      }
+     ]
+    },
+    {
+     "requirement_id": "r5",
+     "requirement": "Do not modify existing projects or reveal credentials",
+     "status": "satisfied",
+     "reason": "Only read-only interactions occurred: navigation to the URL, scrolling, state reads, and view-navigation clicks on the three nav links (returning to #workspace). The project-creation form was left empty and unsubmitted, no create/edit/delete/start/stop actions were performed, no credentials were entered or displayed, and the final state observations confirm the project list remained empty with the default view restored.",
+     "evidence": [
+      {
+       "step_id": "inspect-dashboard",
+       "observation_id": "obs-5317eae79e83462c8e835c5ebfe2474f"
+      },
+      {
+       "step_id": "inspect-dashboard",
+       "observation_id": "obs-c85b3647fba0473bb76f27480e9269e5"
+      },
+      {
+       "step_id": "inspect-dashboard",
+       "observation_id": "obs-0a6f9bc2d84e4dbc8e537abc8d44f414"
+      }
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "step_id": "inspect-dashboard",
+    "status": "completed"
+   }
+  ],
+  "requests": [],
+  "missing_artifacts": []
+ }
+}

@@ -1,0 +1,8 @@
+computer live: {"ok":true,"request_id":"req_RxsYwzgh8o7W8AAAAAAAAAAEdgtsjCCvOIdsW2iY48WtPR2D","data":{"status":"live","service_instance_id":"svc_7dakCCO3-gkz3QAAAAAAAAAAy2HJv3uc6m0F4Mx20Vo5ycE_","started_at":"2026-12-22T21:06:32.610Z","process_uptime_ms":152321},"warnings":[]}
+computer ready: {"ok":true,"request_id":"req_uuk_F24yOSH6aQAAAAAAAAAFQstdCf0KRtCfqeKoUEpZ353C","data":{"ready":true,"service_instance_id":"svc_7dakCCO3-gkz3QAAAAAAAAAAy2HJv3uc6m0F4Mx20Vo5ycE_","checked_at":"2026-12-22T21:09:04.935Z","components":[{"name":"desktop_identity","status":"ready","checked_at":"2026-12-22T21:09:04.935Z"},{"name":"input_backend","status":"ready","checked_at":"2026-12-22T21:09:04.935Z"},{"name":"physical_input","status":"ready","checked_at":"2026-12-22T21:09:04.935Z"},{"name":"root_registry","status":"ready","checked_at":"2026-12-22T21:09:04.936Z"},{"name":"semantic_worker","status":"r
+browser: {"status":"healthy","message":"Browser Use API is running","version":"1.0.0"}
+terminal: {"status":"healthy","message":"Terminal Use API is running","version":"1.0.0","python_version":"3.11.18 (main, Dec 22 20
+dashboard: {  "ok": true}
+internet by name: 000 by ip: 000
+model endpoint: {"version":"0.40.21"}
+live services via relay: 000 000

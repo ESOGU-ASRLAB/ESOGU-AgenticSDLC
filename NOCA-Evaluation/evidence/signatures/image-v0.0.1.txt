@@ -1,0 +1,9 @@
+Flag --new-bundle-format has been deprecated, this will be the only supported format in future versions
+WARNING: Skipping tlog verification is an insecure practice that lacks transparency and auditability verification for the signature.
+
+Verification for ghcr.io/nvidia/noca@sha256:3428c54b5bf0eff4ce4fad57e80d9639af73d7c7da2b99664b2e1cd5e2c0354d --
+The following checks were performed on each of these signatures:
+  - The cosign claims were validated
+  - The signatures were verified against the specified public key
+
+[{"critical":{"identity":{"docker-reference":"ghcr.io/nvidia/noca"},"image":{"docker-manifest-digest":"sha256:3428c54b5bf0eff4ce4fad57e80d9639af73d7c7da2b99664b2e1cd5e2c0354d"},"type":"cosign container image signature"},"optional":null}]

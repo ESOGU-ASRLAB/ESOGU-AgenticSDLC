@@ -1,0 +1,14 @@
+diff --git a/studio-6e72b7b/dashboard/app.js b/studio-6e72b7b/dashboard/app.js
+index 8de02bd..343ed03 100644
+--- a/studio-6e72b7b/dashboard/app.js
++++ b/studio-6e72b7b/dashboard/app.js
+@@ -130,7 +130,9 @@ function updateSessionUi() {
+ }
+ 
+ function setActiveTab(tab, updateHash = true) {
++  const previousTab = activeTab;
+   activeTab = studioTabs.some(([, name]) => name === tab) ? tab : 'workspace';
++  if (activeTab !== previousTab) byId('message').textContent = '';
+   const wsView = byId('view-workspace');
+   const endView = byId('view-endurance');
+   if (wsView) wsView.hidden = activeTab !== 'workspace';

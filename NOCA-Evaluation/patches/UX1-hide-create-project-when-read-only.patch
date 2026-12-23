@@ -1,0 +1,12 @@
+diff --git a/studio-6e72b7b/dashboard/app.js b/studio-6e72b7b/dashboard/app.js
+index 8de02bd..c745ece 100644
+--- a/studio-6e72b7b/dashboard/app.js
++++ b/studio-6e72b7b/dashboard/app.js
+@@ -861,6 +861,7 @@ function displayOverview(data) {
+   byId('task-form').hidden = readOnly || !(current && current.control === 'ACTIVE' && !current.submitted);
+   byId('workflow').hidden = byId('history').hidden = !current;
+   byId('mode-switch-box').hidden = readOnly || !current;
++  byId('intake').closest('details').hidden = readOnly;
+   const devMode = data.developer_workflow || {};
+   byId('dev-mode-note').textContent = current
+     ? (devMode.disposable_native_edit_authorized

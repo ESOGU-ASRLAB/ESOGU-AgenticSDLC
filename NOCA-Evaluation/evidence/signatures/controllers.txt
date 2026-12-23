@@ -1,0 +1,2 @@
+v0.0.1 signature: Signature Verified Successfully | header {'alg': 'EdDSA', 'kid': 'sha256:d781c796af0398b85f7d70ecf7f7b8cb56d00998d122ea3a3295588f4992c6cc', 'typ': 'noca-service-package-manifest+jws'} | hash match: True | commit 9f8e5467dd15b950cb00017c225e88d0e4275787
+v0.0.2-dev-v1 signature: Signature Verified Successfully | header {'alg': 'EdDSA', 'kid': 'sha256:d781c796af0398b85f7d70ecf7f7b8cb56d00998d122ea3a3295588f4992c6cc', 'typ': 'noca-service-package-manifest+jws'} | hash match: True | commit ae9ed5d148dfca28a785139aa37b3e50e23b9c1e

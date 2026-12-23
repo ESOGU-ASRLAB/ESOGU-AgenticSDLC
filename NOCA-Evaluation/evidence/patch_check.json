@@ -1,0 +1,26 @@
+[
+ {
+  "name": "original",
+  "createVisible_readOnly": true,
+  "message_after_refusal": "Read-only endurance monitor; mutations are disabled",
+  "after_same_section": "Read-only endurance monitor; mutations are disabled",
+  "after_chat": "Read-only endurance monitor; mutations are disabled",
+  "after_back": "Read-only endurance monitor; mutations are disabled",
+  "createVisible_ifWritable": {
+   "overviewReadOnly": true,
+   "visible": true
+  }
+ },
+ {
+  "name": "patched",
+  "createVisible_readOnly": false,
+  "message_after_refusal": "This dashboard is read-only; no changes were made",
+  "after_same_section": "This dashboard is read-only; no changes were made",
+  "after_chat": "",
+  "after_back": "",
+  "createVisible_ifWritable": {
+   "overviewReadOnly": true,
+   "visible": true
+  }
+ }
+]
