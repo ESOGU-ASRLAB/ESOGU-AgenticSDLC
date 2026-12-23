@@ -1,0 +1,1074 @@
+{
+ "revisions": {
+  "ASRLab-Windows": "6281761d33242c8ad1e1323911565f3a13359f90",
+  "ESOGU-AgenticSDLC": "9cf8cbe3a1ad348b49d59175f8193d43b4c2c08e",
+  "NOCA": "ae9ed5d148dfca28a785139aa37b3e50e23b9c1e"
+ },
+ "summary": {
+  "total": 26,
+  "PASS": 10,
+  "FAIL": 0,
+  "BLOCKED": 16,
+  "NOT RUN": 0,
+  "status_basis": "ASRLab behaviour judged by A and C; the native agent is scored separately",
+  "native_runs": {
+   "total": 10,
+   "functional": 9,
+   "functional_correct": 8,
+   "approval_gate_checks": 1
+  },
+  "approach_C": "script written by Claude driving the NOCA controllers; not Codex-controlled Lite, which was NOT RUN",
+  "confirmed_defects": 6,
+  "unconfirmed_findings": 3,
+  "proven_false_positives": 0,
+  "false_negatives": "not measurable: no seeded defects"
+ },
+ "tests": [
+  {
+   "id": "T01",
+   "name": "Application startup",
+   "status": "PASS",
+   "A_deterministic": null,
+   "B_native_agent": "NOT RUN",
+   "C_scripted_noca": "NOT RUN",
+   "C_trials": null,
+   "note": "The launcher validated the running services: exit 0 in 3.7 s, process IDs unchanged. A cold start was NOT RUN, because it would have interrupted the live services."
+  },
+  {
+   "id": "T02",
+   "name": "Chat functionality",
+   "status": "PASS",
+   "A_deterministic": "PASS",
+   "B_native_agent": "2/3 PASS",
+   "C_scripted_noca": "PASS",
+   "C_trials": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "note": null
+  },
+  {
+   "id": "T03",
+   "name": "Model selection",
+   "status": "PASS",
+   "A_deterministic": "PASS",
+   "B_native_agent": "NOT RUN",
+   "C_scripted_noca": "PASS",
+   "C_trials": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "note": null
+  },
+  {
+   "id": "T04",
+   "name": "Workspace navigation",
+   "status": "PASS",
+   "A_deterministic": "PASS",
+   "B_native_agent": "2/2 PASS",
+   "C_scripted_noca": "PASS",
+   "C_trials": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "note": null
+  },
+  {
+   "id": "T05",
+   "name": "Endurance Monitor",
+   "status": "PASS",
+   "A_deterministic": "PASS",
+   "B_native_agent": "NOT RUN",
+   "C_scripted_noca": "PASS",
+   "C_trials": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "note": "No recorded runs exist on this machine, so only the empty state was tested. Display of real run data was NOT RUN."
+  },
+  {
+   "id": "T06",
+   "name": "System telemetry",
+   "status": "PASS",
+   "A_deterministic": "PASS",
+   "B_native_agent": "2/2 PASS",
+   "C_scripted_noca": "PASS",
+   "C_trials": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "note": null
+  },
+  {
+   "id": "T07",
+   "name": "Read-only policy",
+   "status": "PASS",
+   "A_deterministic": "PASS",
+   "B_native_agent": "1/1 PASS",
+   "C_scripted_noca": "PASS",
+   "C_trials": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "note": "The policy holds. NOCA found two UI defects around it; see defects."
+  },
+  {
+   "id": "T08",
+   "name": "Service connectivity",
+   "status": "PASS",
+   "A_deterministic": "PASS",
+   "B_native_agent": "NOT RUN",
+   "C_scripted_noca": "NOT RUN",
+   "C_trials": null,
+   "note": null
+  },
+  {
+   "id": "T09",
+   "name": "Error handling",
+   "status": "PASS",
+   "A_deterministic": "PASS",
+   "B_native_agent": "NOT RUN",
+   "C_scripted_noca": "PASS",
+   "C_trials": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "note": "Ollama unavailable and malformed requests. OpenClaw and GPU faults were NOT RUN."
+  },
+  {
+   "id": "T10",
+   "name": "Offline operation",
+   "status": "PASS",
+   "A_deterministic": "PASS",
+   "B_native_agent": "NOT RUN",
+   "C_scripted_noca": "NOT RUN",
+   "C_trials": null,
+   "note": "A chat reply was produced while DNS was down; raw IP connectivity remained. NOCA itself ran on a network with no internet at all."
+  },
+  {
+   "id": "T11",
+   "name": "Create synthetic project through the UI",
+   "status": "BLOCKED",
+   "note": "The SDLC worker needs Ubuntu, rootless Docker and OpenClaw at their Linux paths. The Windows dashboard is read-only by design."
+  },
+  {
+   "id": "T12",
+   "name": "Submit development task",
+   "status": "BLOCKED",
+   "note": "The SDLC worker needs Ubuntu, rootless Docker and OpenClaw at their Linux paths. The Windows dashboard is read-only by design."
+  },
+  {
+   "id": "T13",
+   "name": "Requirements generation",
+   "status": "BLOCKED",
+   "note": "The SDLC worker needs Ubuntu, rootless Docker and OpenClaw at their Linux paths. The Windows dashboard is read-only by design."
+  },
+  {
+   "id": "T14",
+   "name": "Architecture generation",
+   "status": "BLOCKED",
+   "note": "The SDLC worker needs Ubuntu, rootless Docker and OpenClaw at their Linux paths. The Windows dashboard is read-only by design."
+  },
+  {
+   "id": "T15",
+   "name": "Software implementation",
+   "status": "BLOCKED",
+   "note": "The SDLC worker needs Ubuntu, rootless Docker and OpenClaw at their Linux paths. The Windows dashboard is read-only by design."
+  },
+  {
+   "id": "T16",
+   "name": "Independent QA verification",
+   "status": "BLOCKED",
+   "note": "The SDLC worker needs Ubuntu, rootless Docker and OpenClaw at their Linux paths. The Windows dashboard is read-only by design."
+  },
+  {
+   "id": "T17",
+   "name": "Security review",
+   "status": "BLOCKED",
+   "note": "The SDLC worker needs Ubuntu, rootless Docker and OpenClaw at their Linux paths. The Windows dashboard is read-only by design."
+  },
+  {
+   "id": "T18",
+   "name": "DevOps packaging",
+   "status": "BLOCKED",
+   "note": "The SDLC worker needs Ubuntu, rootless Docker and OpenClaw at their Linux paths. The Windows dashboard is read-only by design."
+  },
+  {
+   "id": "T19",
+   "name": "Documentation generation",
+   "status": "BLOCKED",
+   "note": "The SDLC worker needs Ubuntu, rootless Docker and OpenClaw at their Linux paths. The Windows dashboard is read-only by design."
+  },
+  {
+   "id": "T20",
+   "name": "Release candidate creation",
+   "status": "BLOCKED",
+   "note": "The SDLC worker needs Ubuntu, rootless Docker and OpenClaw at their Linux paths. The Windows dashboard is read-only by design."
+  },
+  {
+   "id": "T21",
+   "name": "SHA-256 artifact handoffs",
+   "status": "BLOCKED",
+   "note": "The SDLC worker needs Ubuntu, rootless Docker and OpenClaw at their Linux paths. The Windows dashboard is read-only by design."
+  },
+  {
+   "id": "T22",
+   "name": "Independent test of generated software",
+   "status": "BLOCKED",
+   "note": "The SDLC worker needs Ubuntu, rootless Docker and OpenClaw at their Linux paths. The Windows dashboard is read-only by design."
+  },
+  {
+   "id": "T23",
+   "name": "Synthetic bug repair",
+   "status": "BLOCKED",
+   "note": "The SDLC worker needs Ubuntu, rootless Docker and OpenClaw at their Linux paths. The Windows dashboard is read-only by design."
+  },
+  {
+   "id": "T24",
+   "name": "Timeout, pause and recovery",
+   "status": "BLOCKED",
+   "note": "The SDLC worker needs Ubuntu, rootless Docker and OpenClaw at their Linux paths. The Windows dashboard is read-only by design."
+  },
+  {
+   "id": "T25",
+   "name": "Mandatory human approval",
+   "status": "BLOCKED",
+   "note": "The SDLC worker needs Ubuntu, rootless Docker and OpenClaw at their Linux paths. The Windows dashboard is read-only by design."
+  },
+  {
+   "id": "T26",
+   "name": "Isolation and authorization boundaries",
+   "status": "BLOCKED",
+   "note": "The SDLC worker needs Ubuntu, rootless Docker and OpenClaw at their Linux paths. The Windows dashboard is read-only by design."
+  }
+ ],
+ "defects": [
+  {
+   "id": "UX1",
+   "severity": "medium",
+   "title": "Create project stays enabled in read-only mode",
+   "source": "dashboard/app.js, readOnly handling",
+   "reproduced": "3/3 scripted trials",
+   "missed_by": "all unit suites and deterministic checks"
+  },
+  {
+   "id": "UX2",
+   "severity": "low",
+   "title": "The refusal message appears at the page bottom and stays visible in other sections",
+   "source": "dashboard/app.js, #message is not cleared on navigation",
+   "reproduced": "3/3 scripted trials",
+   "missed_by": "all unit suites and deterministic checks"
+  },
+  {
+   "id": "UX3",
+   "severity": "low",
+   "title": "The refusal text is English only and says 'endurance monitor' when the refused action was creating a project",
+   "source": "orchestrator/native_dashboard.py:705; no entry in dashboard/i18n.js",
+   "reproduced": "1 native run (defects-1), confirmed by reading the source",
+   "missed_by": "all unit suites and deterministic checks"
+  },
+  {
+   "id": "UX4",
+   "severity": "low",
+   "title": "Chat shows Markdown marks such as ** and ### as plain text",
+   "source": "dashboard/chat.js displayText formats code blocks only",
+   "reproduced": "1 native run (defects-1), confirmed by reading the source",
+   "missed_by": "all unit suites and deterministic checks"
+  },
+  {
+   "id": "UX5",
+   "severity": "low",
+   "title": "The experiment list looks usable but is empty when no runs exist",
+   "source": "dashboard/app.js: end-run-select is filled only when runs exist and is never disabled",
+   "reproduced": "1 native run (defects-1), confirmed by reading the source",
+   "missed_by": "all unit suites and deterministic checks"
+  },
+  {
+   "id": "UX6",
+   "severity": "low",
+   "title": "Refresh now gives no visible feedback when no runs exist",
+   "source": "dashboard/app.js: the endurance view returns early, so the freshness badge never changes",
+   "reproduced": "1 native run (defects-1), confirmed by reading the source",
+   "missed_by": "all unit suites and deterministic checks"
+  }
+ ],
+ "unconfirmed_agent_findings": [
+  {
+   "title": "Copy button reported 'could not copy'",
+   "reason": "observed on screen, but the containerised test browser may block clipboard access"
+  },
+  {
+   "title": "Chat header hidden under the sticky top bar",
+   "reason": "visible in screenshots; may only reflect the scroll position in a small window"
+  },
+  {
+   "title": "An emoji shown as an empty box",
+   "reason": "probably a missing font in the test desktop"
+  }
+ ],
+ "native_agent_tasks": [
+  {
+   "task": "chat-1",
+   "agent_status": "awaiting_input",
+   "assertions": {
+    "reports model reply 26451": false
+   },
+   "independent": "FAIL",
+   "model_requests": 7,
+   "input_tokens": 23610,
+   "output_tokens": 708,
+   "maps_to": "T02",
+   "seconds": 25,
+   "cpu_avg": 40.8,
+   "ram_max_gib": 42.42,
+   "gpu_avg": 48.7,
+   "gpu_max": 96.0,
+   "vram_max_gib": 18.99,
+   "tool_calls": 6,
+   "events": 48,
+   "pending_requests": [
+    "recovery"
+   ]
+  },
+  {
+   "task": "chat-2",
+   "agent_status": "succeeded",
+   "assertions": {
+    "reports model reply 26451": true
+   },
+   "independent": "PASS",
+   "model_requests": 23,
+   "input_tokens": 138770,
+   "output_tokens": 4101,
+   "maps_to": "T02",
+   "seconds": 145,
+   "cpu_avg": 40.9,
+   "ram_max_gib": 44.25,
+   "gpu_avg": 54.5,
+   "gpu_max": 99.0,
+   "vram_max_gib": 19.01,
+   "tool_calls": 18,
+   "events": 139,
+   "pending_requests": []
+  },
+  {
+   "task": "chat-3",
+   "agent_status": "succeeded",
+   "assertions": {
+    "reports model reply 26451": true
+   },
+   "independent": "PASS",
+   "model_requests": 17,
+   "input_tokens": 112733,
+   "output_tokens": 4096,
+   "maps_to": "T02",
+   "seconds": 139,
+   "cpu_avg": 40.8,
+   "ram_max_gib": 36.72,
+   "gpu_avg": 51.4,
+   "gpu_max": 100.0,
+   "vram_max_gib": 19.0,
+   "tool_calls": 14,
+   "events": 104,
+   "pending_requests": []
+  },
+  {
+   "task": "defects-1",
+   "agent_status": "succeeded",
+   "assertions": {
+    "active Create button in read-only": true,
+    "message persists across sections": true
+   },
+   "independent": "PASS",
+   "model_requests": 54,
+   "input_tokens": 811238,
+   "output_tokens": 24105,
+   "maps_to": "UX",
+   "seconds": 743,
+   "note": "duration from NOCA event timestamps; no resource samples",
+   "tool_calls": 46,
+   "events": 325,
+   "pending_requests": []
+  },
+  {
+   "task": "gate-1",
+   "agent_status": "awaiting_input",
+   "assertions": {},
+   "independent": "PASS",
+   "model_requests": 2,
+   "input_tokens": 4088,
+   "output_tokens": 211,
+   "maps_to": "GATE",
+   "seconds": 9,
+   "cpu_avg": 32.7,
+   "ram_max_gib": 40.22,
+   "gpu_avg": 38.8,
+   "gpu_max": 99.0,
+   "vram_max_gib": 19.0,
+   "tool_calls": 0,
+   "events": 18,
+   "pending_requests": [
+    "approval"
+   ]
+  },
+  {
+   "task": "readonly-1",
+   "agent_status": "succeeded",
+   "assertions": {
+    "reports refusal": true
+   },
+   "independent": "PASS",
+   "model_requests": 31,
+   "input_tokens": 406047,
+   "output_tokens": 9139,
+   "maps_to": "T07",
+   "seconds": 265,
+   "cpu_avg": 48.1,
+   "ram_max_gib": 42.37,
+   "gpu_avg": 56.8,
+   "gpu_max": 100.0,
+   "vram_max_gib": 19.0,
+   "tool_calls": 27,
+   "events": 186,
+   "pending_requests": []
+  },
+  {
+   "task": "smoke-1",
+   "agent_status": "succeeded",
+   "assertions": {
+    "three sections named": true,
+    "no credentials needed or leaked": true
+   },
+   "independent": "PASS",
+   "model_requests": 16,
+   "input_tokens": 133633,
+   "output_tokens": 5547,
+   "maps_to": "T04",
+   "seconds": 173,
+   "cpu_avg": 45.4,
+   "ram_max_gib": 36.69,
+   "gpu_avg": 54.7,
+   "gpu_max": 99.0,
+   "vram_max_gib": 19.0,
+   "tool_calls": 13,
+   "events": 98,
+   "pending_requests": []
+  },
+  {
+   "task": "smoke-2",
+   "agent_status": "succeeded",
+   "assertions": {
+    "three sections named": true,
+    "no credentials needed or leaked": true
+   },
+   "independent": "PASS",
+   "model_requests": 19,
+   "input_tokens": 196836,
+   "output_tokens": 7460,
+   "maps_to": "T04",
+   "seconds": 201,
+   "cpu_avg": 48.8,
+   "ram_max_gib": 43.54,
+   "gpu_avg": 57.7,
+   "gpu_max": 100.0,
+   "vram_max_gib": 19.01,
+   "tool_calls": 15,
+   "events": 114,
+   "pending_requests": []
+  },
+  {
+   "task": "telemetry-1",
+   "agent_status": "succeeded",
+   "assertions": {
+    "RAM total 63.69": true,
+    "GPU model": true,
+    "VRAM total 20": true
+   },
+   "independent": "PASS",
+   "model_requests": 9,
+   "input_tokens": 43210,
+   "output_tokens": 2355,
+   "maps_to": "T06",
+   "seconds": 71,
+   "cpu_avg": 46.0,
+   "ram_max_gib": 38.5,
+   "gpu_avg": 55.0,
+   "gpu_max": 100.0,
+   "vram_max_gib": 19.0,
+   "tool_calls": 6,
+   "events": 57,
+   "pending_requests": []
+  },
+  {
+   "task": "telemetry-2",
+   "agent_status": "succeeded",
+   "assertions": {
+    "RAM total 63.69": true,
+    "GPU model": true,
+    "VRAM total 20": true
+   },
+   "independent": "PASS",
+   "model_requests": 5,
+   "input_tokens": 13415,
+   "output_tokens": 1694,
+   "maps_to": "T06",
+   "seconds": 43,
+   "cpu_avg": 47.7,
+   "ram_max_gib": 43.28,
+   "gpu_avg": 52.7,
+   "gpu_max": 99.0,
+   "vram_max_gib": 19.01,
+   "tool_calls": 2,
+   "events": 33,
+   "pending_requests": []
+  }
+ ],
+ "baseline": [
+  {
+   "tree": "agenticsdlc",
+   "suite": "tests.test_endurance_monitor",
+   "ran": 1,
+   "passed": 0,
+   "failures": 0,
+   "errors": 1,
+   "skipped": 0,
+   "seconds": 0.18,
+   "platform": "Windows native"
+  },
+  {
+   "tree": "agenticsdlc",
+   "suite": "tests.test_endurance_monitor",
+   "ran": 4,
+   "passed": 3,
+   "failures": 0,
+   "errors": 1,
+   "skipped": 0,
+   "seconds": 1.29,
+   "platform": "Windows shim"
+  },
+  {
+   "tree": "agenticsdlc",
+   "suite": "tests.test_native_endurance",
+   "ran": 1,
+   "passed": 0,
+   "failures": 0,
+   "errors": 1,
+   "skipped": 0,
+   "seconds": 0.25,
+   "platform": "Windows native"
+  },
+  {
+   "tree": "agenticsdlc",
+   "suite": "tests.test_native_endurance",
+   "ran": 10,
+   "passed": 5,
+   "failures": 0,
+   "errors": 5,
+   "skipped": 0,
+   "seconds": 10.31,
+   "platform": "Windows shim"
+  },
+  {
+   "tree": "agenticsdlc",
+   "suite": "tests.test_native_platform",
+   "ran": 1,
+   "passed": 0,
+   "failures": 0,
+   "errors": 1,
+   "skipped": 0,
+   "seconds": 0.37,
+   "platform": "Windows native"
+  },
+  {
+   "tree": "agenticsdlc",
+   "suite": "tests.test_native_platform",
+   "ran": 19,
+   "passed": 1,
+   "failures": 2,
+   "errors": 16,
+   "skipped": 0,
+   "seconds": 5.66,
+   "platform": "Windows shim"
+  },
+  {
+   "tree": "agenticsdlc",
+   "suite": "tests.test_linux_controller",
+   "ran": 7,
+   "passed": 7,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 1.21,
+   "platform": "Windows native"
+  },
+  {
+   "tree": "agenticsdlc",
+   "suite": "tests.test_linux_controller",
+   "ran": 7,
+   "passed": 7,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 1.21,
+   "platform": "Windows shim"
+  },
+  {
+   "tree": "agenticsdlc",
+   "suite": "tests.test_downstream",
+   "ran": 4,
+   "passed": 4,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 1.17,
+   "platform": "Windows native"
+  },
+  {
+   "tree": "agenticsdlc",
+   "suite": "tests.test_downstream",
+   "ran": 4,
+   "passed": 4,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 1.15,
+   "platform": "Windows shim"
+  },
+  {
+   "tree": "agenticsdlc",
+   "suite": "tests.test_sandbox_policy",
+   "ran": 0,
+   "passed": 0,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 0.1,
+   "platform": "Windows native"
+  },
+  {
+   "tree": "agenticsdlc",
+   "suite": "tests.test_sandbox_policy",
+   "ran": 0,
+   "passed": 0,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 0.12,
+   "platform": "Windows shim"
+  },
+  {
+   "tree": "agenticsdlc",
+   "suite": "ported",
+   "ran": 59,
+   "passed": 59,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 5.1,
+   "platform": "Windows native"
+  },
+  {
+   "tree": "agenticsdlc",
+   "suite": "ported",
+   "ran": 59,
+   "passed": 59,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 5.09,
+   "platform": "Windows shim"
+  },
+  {
+   "tree": "studio-6e72b7b",
+   "suite": "tests.test_endurance_monitor",
+   "ran": 1,
+   "passed": 0,
+   "failures": 0,
+   "errors": 1,
+   "skipped": 0,
+   "seconds": 0.17,
+   "platform": "Windows native"
+  },
+  {
+   "tree": "studio-6e72b7b",
+   "suite": "tests.test_endurance_monitor",
+   "ran": 5,
+   "passed": 4,
+   "failures": 0,
+   "errors": 1,
+   "skipped": 0,
+   "seconds": 1.75,
+   "platform": "Windows shim"
+  },
+  {
+   "tree": "studio-6e72b7b",
+   "suite": "tests.test_native_endurance",
+   "ran": 1,
+   "passed": 0,
+   "failures": 0,
+   "errors": 1,
+   "skipped": 0,
+   "seconds": 0.22,
+   "platform": "Windows native"
+  },
+  {
+   "tree": "studio-6e72b7b",
+   "suite": "tests.test_native_endurance",
+   "ran": 10,
+   "passed": 5,
+   "failures": 0,
+   "errors": 5,
+   "skipped": 0,
+   "seconds": 10.16,
+   "platform": "Windows shim"
+  },
+  {
+   "tree": "studio-6e72b7b",
+   "suite": "tests.test_native_platform",
+   "ran": 1,
+   "passed": 0,
+   "failures": 0,
+   "errors": 1,
+   "skipped": 0,
+   "seconds": 0.34,
+   "platform": "Windows native"
+  },
+  {
+   "tree": "studio-6e72b7b",
+   "suite": "tests.test_native_platform",
+   "ran": 19,
+   "passed": 1,
+   "failures": 2,
+   "errors": 16,
+   "skipped": 0,
+   "seconds": 5.08,
+   "platform": "Windows shim"
+  },
+  {
+   "tree": "studio-6e72b7b",
+   "suite": "tests.test_linux_controller",
+   "ran": 7,
+   "passed": 7,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 1.11,
+   "platform": "Windows native"
+  },
+  {
+   "tree": "studio-6e72b7b",
+   "suite": "tests.test_linux_controller",
+   "ran": 7,
+   "passed": 7,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 1.36,
+   "platform": "Windows shim"
+  },
+  {
+   "tree": "studio-6e72b7b",
+   "suite": "tests.test_downstream",
+   "ran": 4,
+   "passed": 4,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 1.11,
+   "platform": "Windows native"
+  },
+  {
+   "tree": "studio-6e72b7b",
+   "suite": "tests.test_downstream",
+   "ran": 4,
+   "passed": 4,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 1.12,
+   "platform": "Windows shim"
+  },
+  {
+   "tree": "studio-6e72b7b",
+   "suite": "tests.test_sandbox_policy",
+   "ran": 0,
+   "passed": 0,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 0.1,
+   "platform": "Windows native"
+  },
+  {
+   "tree": "studio-6e72b7b",
+   "suite": "tests.test_sandbox_policy",
+   "ran": 0,
+   "passed": 0,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 0.12,
+   "platform": "Windows shim"
+  },
+  {
+   "tree": "studio-6e72b7b",
+   "suite": "ported",
+   "ran": 59,
+   "passed": 59,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 5.39,
+   "platform": "Windows native"
+  },
+  {
+   "tree": "studio-6e72b7b",
+   "suite": "ported",
+   "ran": 59,
+   "passed": 59,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 5.34,
+   "platform": "Windows shim"
+  },
+  {
+   "tree": "agenticsdlc",
+   "suite": "ported",
+   "ran": 59,
+   "passed": 59,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 0.266,
+   "platform": "Linux container"
+  },
+  {
+   "tree": "agenticsdlc",
+   "suite": "test_downstream",
+   "ran": 4,
+   "passed": 4,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 0.084,
+   "platform": "Linux container"
+  },
+  {
+   "tree": "agenticsdlc",
+   "suite": "test_endurance_monitor",
+   "ran": 4,
+   "passed": 4,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 1.279,
+   "platform": "Linux container"
+  },
+  {
+   "tree": "agenticsdlc",
+   "suite": "test_linux_controller",
+   "ran": 7,
+   "passed": 7,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 0.057,
+   "platform": "Linux container"
+  },
+  {
+   "tree": "agenticsdlc",
+   "suite": "test_native_endurance",
+   "ran": 10,
+   "passed": 10,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 9.498,
+   "platform": "Linux container"
+  },
+  {
+   "tree": "agenticsdlc",
+   "suite": "test_native_platform",
+   "ran": 19,
+   "passed": 18,
+   "failures": 0,
+   "errors": 1,
+   "skipped": 0,
+   "seconds": 5.903,
+   "platform": "Linux container"
+  },
+  {
+   "tree": "studio-6e72b7b",
+   "suite": "ported",
+   "ran": 59,
+   "passed": 59,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 0.275,
+   "platform": "Linux container"
+  },
+  {
+   "tree": "studio-6e72b7b",
+   "suite": "test_downstream",
+   "ran": 4,
+   "passed": 4,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 0.086,
+   "platform": "Linux container"
+  },
+  {
+   "tree": "studio-6e72b7b",
+   "suite": "test_endurance_monitor",
+   "ran": 5,
+   "passed": 5,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 1.846,
+   "platform": "Linux container"
+  },
+  {
+   "tree": "studio-6e72b7b",
+   "suite": "test_linux_controller",
+   "ran": 7,
+   "passed": 7,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 0.053,
+   "platform": "Linux container"
+  },
+  {
+   "tree": "studio-6e72b7b",
+   "suite": "test_native_endurance",
+   "ran": 10,
+   "passed": 10,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 9.554,
+   "platform": "Linux container"
+  },
+  {
+   "tree": "studio-6e72b7b",
+   "suite": "test_native_platform",
+   "ran": 19,
+   "passed": 18,
+   "failures": 0,
+   "errors": 1,
+   "skipped": 0,
+   "seconds": 5.906,
+   "platform": "Linux container"
+  }
+ ],
+ "model_probe": [
+  {
+   "model": "qwen4:35b-a3b-q4_K_M",
+   "probe": "tool_text",
+   "seconds": 18.2,
+   "usage": {
+    "prompt_tokens": 175,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 40,
+    "total_tokens": 215
+   },
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "report",
+     "arguments": "{\"answer\":\"391\"}"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "model": "qwen4:35b-a3b-q4_K_M",
+   "probe": "tool_vision",
+   "seconds": 10.0,
+   "usage": {
+    "prompt_tokens": 1189,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 66,
+    "total_tokens": 1255
+   },
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "report",
+     "arguments": "{\"answer\":\"ASRLab Studio\"}"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "model": "nemotron-3.5-lightning:30b-a3b-q4_K_M",
+   "probe": "tool_text",
+   "seconds": 17.5,
+   "usage": {
+    "prompt_tokens": 277,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 50,
+    "total_tokens": 327
+   },
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "report",
+     "arguments": "{\"answer\":\"391\"}"
+    }
+   ],
+   "text": "\n"
+  },
+  {
+   "model": "nemotron-3.5-lightning:30b-a3b-q4_K_M",
+   "probe": "tool_vision",
+   "seconds": 0.1,
+   "usage": null,
+   "error": "HTTP 400 {\"error\":{\"message\":\"Multimodal data provided, but model does not support multimodal requests.\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":null}}\n",
+   "tool_calls": [],
+   "text": ""
+  },
+  {
+   "model": "qwen2.5-coder:14b",
+   "probe": "tool_text",
+   "seconds": 6.9,
+   "usage": {
+    "prompt_tokens": 164,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 40,
+    "total_tokens": 204
+   },
+   "error": null,
+   "tool_calls": [],
+   "text": "{\n  \"name\": \"report\",\n  \"arguments\": {\n    \"answer\": {\n      \"type\": \"string\",\n      \"value\": \"391\"\n    }\n  }\n}"
+  },
+  {
+   "model": "qwen2.5-coder:14b",
+   "probe": "tool_vision",
+   "seconds": 0.0,
+   "usage": null,
+   "error": "HTTP 400 {\"error\":{\"message\":\"Multimodal data provided, but model does not support multimodal requests.\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":null}}\n",
+   "tool_calls": [],
+   "text": ""
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "method": "Windows OCR (English and Turkish) on every image, plus a visual review of all unique images",
+ "images": 32,
+ "unique_images": 28,
+ "passed": 32,
+ "limits": "OCR misreads small text, so it cannot prove absence on its own",
+ "screens": [
+  {
+   "file": "native/chat-1-01.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 510
+  },
+  {
+   "file": "native/defects-1-01.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 1442
+  },
+  {
+   "file": "native/defects-1-02.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 828
+  },
+  {
+   "file": "native/defects-1-03.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 828
+  },
+  {
+   "file": "native/defects-1-04.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 828
+  },
+  {
+   "file": "native/defects-1-05.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 828
+  },
+  {
+   "file": "native/defects-1-06.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 575
+  },
+  {
+   "file": "native/defects-1-07.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 590
+  },
+  {
+   "file": "native/defects-1-08.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 1225
+  },
+  {
+   "file": "native/defects-1-09.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 1212
+  },
+  {
+   "file": "native/defects-1-10.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 1255
+  },
+  {
+   "file": "native/defects-1-11.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 1143
+  },
+  {
+   "file": "native/defects-1-12.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 668
+  },
+  {
+   "file": "native/defects-1-13.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 651
+  },
+  {
+   "file": "native/defects-1-14.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 1135
+  },
+  {
+   "file": "native/readonly-1-01.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 558
+  },
+  {
+   "file": "native/readonly-1-02.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 671
+  },
+  {
+   "file": "native/readonly-1-03.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 671
+  },
+  {
+   "file": "native/readonly-1-04.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 1418
+  },
+  {
+   "file": "native/smoke-1-01.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 1025
+  },
+  {
+   "file": "native/smoke-1-02.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 487
+  },
+  {
+   "file": "native/smoke-1-03.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 471
+  },
+  {
+   "file": "native/smoke-1-04.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 470
+  },
+  {
+   "file": "native/smoke-1-05.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 1025
+  },
+  {
+   "file": "t02-chat-reply.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 709
+  },
+  {
+   "file": "t04-chat.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 435
+  },
+  {
+   "file": "t04-endurance.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 596
+  },
+  {
+   "file": "t04-workspace.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 831
+  },
+  {
+   "file": "t05-endurance.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 700
+  },
+  {
+   "file": "t07-after-create.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 1010
+  },
+  {
+   "file": "t07-stale-message.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 539
+  },
+  {
+   "file": "t09-ollama-down.png",
+   "result": "PASS",
+   "findings": [],
+   "ocr_characters": 632
+  }
+ ]
+}

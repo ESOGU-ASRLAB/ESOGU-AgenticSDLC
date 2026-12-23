@@ -1,0 +1,11 @@
+ready_ms 1579
+health {"status":"healthy","message":"Terminal Use API is running","version":"1.0.0","python_version":"3.11.18 (main, Dec 22 2026, 20:12:36) [GCC 14.2.1 20250110 (Red Hat 14.2.1-13)]"}
+no_token 401
+bad_token 403
+untrusted_tls exit=60
+exec {"success":true,"output":"NOCA-42\n1000\nlo","error":null,"return_code":0,"working_directory":"/tmp"}
+INFO:     127.0.0.1:39322 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39338 - "POST /command/execute HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:39344 - "POST /command/execute HTTP/1.1" 403 Forbidden
+2026-12-22 20:58:18,398 - services.terminal_service - INFO - Running command: echo NOCA-$((6*7)); id -u; ls /sys/class/net in directory: /tmp
+INFO:     127.0.0.1:39360 - "POST /command/execute HTTP/1.1" 200 OK

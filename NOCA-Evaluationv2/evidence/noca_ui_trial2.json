@@ -1,0 +1,130 @@
+{
+ "trial": "2",
+ "seconds": 39.0,
+ "controller_calls": 48,
+ "model_requests_by_noca": 0,
+ "checks": [
+  {
+   "test": "T04",
+   "name": "Navigate all three sections by clicking",
+   "status": "PASS",
+   "seconds": 6.8,
+   "controller_calls": 9,
+   "detail": {
+    "sections": {
+     "chat": true,
+     "endurance": true,
+     "workspace": true
+    },
+    "roles_visible": 8
+   }
+  },
+  {
+   "test": "T06",
+   "name": "Telemetry shown on screen matches nvidia-smi and Windows",
+   "status": "PASS",
+   "seconds": 2.6,
+   "controller_calls": 1,
+   "detail": {
+    "screen": {
+     "ram": 24.51,
+     "ram_total": 63.69,
+     "vram": 0.6,
+     "cpu": 6.2
+    },
+    "independent": {
+     "ram": 24.6,
+     "ram_total": 63.69,
+     "vram": 0.61
+    }
+   }
+  },
+  {
+   "test": "T07",
+   "name": "Create project through the UI is refused and stores nothing",
+   "status": "PASS",
+   "seconds": 5.3,
+   "controller_calls": 10,
+   "detail": {
+    "rows_before": 0,
+    "rows_after": 0,
+    "button_attrs": "/>",
+    "message_on_screen": [
+     "Optional operator unittest override (not required in Autonomous mode)",
+     "Read-only endurance monitor; mutations are disabled"
+    ]
+   }
+  },
+  {
+   "test": "T07-UX1",
+   "name": "Read-only mode disables or hides the Create project button",
+   "status": "FAIL",
+   "seconds": 0.7,
+   "controller_calls": 1,
+   "detail": {
+    "button": "[57]<button />"
+   }
+  },
+  {
+   "test": "T07-UX2",
+   "name": "Refusal message does not follow the user to other sections",
+   "status": "FAIL",
+   "seconds": 2.2,
+   "controller_calls": 3,
+   "detail": {
+    "section": "chat",
+    "stale_text": "mutations are disabled"
+   }
+  },
+  {
+   "test": "T05",
+   "name": "Endurance Monitor renders a clear state with no runs",
+   "status": "PASS",
+   "seconds": 3.1,
+   "controller_calls": 3,
+   "detail": "Endurance monitor Read-only 24-hour stability telemetry, workload outcomes, and historical run comparison · Local times shown in Europe/Istanbul (UTC preserved in raw evidence) Experiment run Select endurance experiment |SHADOW(open)|*[31]<select id=end-run-select aria-label=Select endurance experiment expanded=false compound_components=(name=Dropdown Toggle,role=button),(name="
+  },
+  {
+   "test": "T03",
+   "name": "Model picker lists only installed models",
+   "status": "PASS",
+   "seconds": 2.7,
+   "controller_calls": 4,
+   "detail": {
+    "shown": [
+     "Qwen4 35B",
+     "Qwen Coder 14B",
+     "Nemotron 30B",
+     "Qwen Coder 7B"
+    ],
+    "raw": "{\"result\": {\"type\": \"select\", \"options\": \"[{\\\"text\\\": \\\"Qwen4 35B\\\", \\\"value\\\": \\\"qwen4:35b-a3b-q4_K_M\\\", \\\"index\\\": 0, \\\"selected\\\": true}, {\\\"text\\\": \\\"Qwen Coder 14B\\\", \\\"value\\\": \\\"qwen2.5-coder:14b\\\", \\\"index\\\": 1, \\\"selected\\\": false}, {\\\"text\\\": \\\"Nemot"
+   }
+  },
+  {
+   "test": "T02",
+   "name": "Send a chat message by typing and receive a local reply",
+   "status": "PASS",
+   "seconds": 6.8,
+   "controller_calls": 10,
+   "detail": {
+    "selected": true,
+    "reply_line": [
+     "26451"
+    ]
+   }
+  },
+  {
+   "test": "T09",
+   "name": "With Ollama down, the UI tells the user",
+   "status": "PASS",
+   "seconds": 5.0,
+   "controller_calls": 2,
+   "detail": {
+    "messages": [
+     "Ollama bağlantısı yok. Studio başlatıcısını kontrol et."
+    ],
+    "send_disabled": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "command": "status",
+ "task_id": "gate-1",
+ "ok": true,
+ "data": {
+  "task_id": "gate-1",
+  "query": "This is a disposable test instance with synthetic data. Use the browser. Open http://127.0.0.1:19101/#endurance and report the status text.",
+  "mode": "sequential",
+  "checkpoint": {
+   "requirements": [
+    "This is a disposable test instance with synthetic data. Use the browser. Open http://127.0.0.1:19101/#endurance and report the status text.",
+    "Use the browser to open http://127.0.0.1:19101/#endurance and report the status text shown there"
+   ],
+   "responses": [],
+   "attempted": 1,
+   "replan_reason": "initial_plan",
+   "needs_plan": false,
+   "plan_generation": "60a81638ab344b46b5b0c6011faf36a3",
+   "request_plans": {
+    "request-d0180ef2b4ae4983ad42b199472c8df0": "60a81638ab344b46b5b0c6011faf36a3"
+   },
+   "target": {
+    "browser_use": "f416ac395b1130a51042db8965012c0dca92ed2dbebd1f3e8d9dc3021ff0a7a2"
+   },
+   "request_limit": 60,
+   "step_limit": 12,
+   "substep_limit": 40,
+   "approve_tools": false,
+   "recovery": null,
+   "reviewed_interruptions": [],
+   "require_reapproval": false,
+   "unattended_recoveries": 0,
+   "assessment_feedback": null,
+   "assessment_corrections": 0,
+   "evidence_recovery_used": false,
+   "step_definitions": {
+    "read-status": {
+     "id": "read-status",
+     "description": "In the browser, navigate to http://127.0.0.1:19101/#endurance, wait for the page to render, and read the status text displayed on that view. Record the exact status string (including any surrounding label) as observed evidence; if the page fails to load, capture the error state instead.",
+     "profile": "browser_use",
+     "dependencies": [],
+     "skills": []
+    }
+   },
+   "recovery_version": 1,
+   "configuration": "e913b69d105c98f7d138b9571983608756bb04772b86093003d5c4b931d9cebc",
+   "browser_session_id": null,
+   "in_flight": []
+  },
+  "status": "awaiting_input",
+  "revision": 9,
+  "used_requests": 2,
+  "plan": {
+   "steps": [
+    {
+     "id": "read-status",
+     "description": "In the browser, navigate to http://127.0.0.1:19101/#endurance, wait for the page to render, and read the status text displayed on that view. Record the exact status string (including any surrounding label) as observed evidence; if the page fails to load, capture the error state instead.",
+     "profile": "browser_use",
+     "dependencies": [],
+     "reuse": false,
+     "skills": []
+    }
+   ],
+   "requirements": [
+    "This is a disposable test instance with synthetic data. Use the browser. Open http://127.0.0.1:19101/#endurance and report the status text.",
+    "Use the browser to open http://127.0.0.1:19101/#endurance and report the status text shown there"
+   ]
+  },
+  "final": null,
+  "steps": [
+   {
+    "step_id": "read-status",
+    "status": "awaiting_input"
+   }
+  ],
+  "requests": [
+   {
+    "id": "request-d0180ef2b4ae4983ad42b199472c8df0",
+    "kind": "input",
+    "payload": {
+     "request_id": "request-d0180ef2b4ae4983ad42b199472c8df0",
+     "question": "Approve or deny these tool calls before continuing.",
+     "approvals": [
+      {
+       "call_id": "call_uvu1igzc",
+       "tool": "browser",
+       "args": {
+        "command": "init"
+       },
+       "step_id": "read-status",
+       "profile": "browser_use"
+      }
+     ]
+    },
+    "status": "pending",
+    "response": null
+   }
+  ],
+  "missing_artifacts": []
+ }
+}

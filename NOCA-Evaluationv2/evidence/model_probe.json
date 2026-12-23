@@ -1,0 +1,99 @@
+[
+ {
+  "model": "qwen4:35b-a3b-q4_K_M",
+  "probe": "tool_text",
+  "seconds": 18.2,
+  "usage": {
+   "prompt_tokens": 175,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens": 40,
+   "total_tokens": 215
+  },
+  "error": null,
+  "tool_calls": [
+   {
+    "name": "report",
+    "arguments": "{\"answer\":\"391\"}"
+   }
+  ],
+  "text": ""
+ },
+ {
+  "model": "qwen4:35b-a3b-q4_K_M",
+  "probe": "tool_vision",
+  "seconds": 10.0,
+  "usage": {
+   "prompt_tokens": 1189,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens": 66,
+   "total_tokens": 1255
+  },
+  "error": null,
+  "tool_calls": [
+   {
+    "name": "report",
+    "arguments": "{\"answer\":\"ASRLab Studio\"}"
+   }
+  ],
+  "text": ""
+ },
+ {
+  "model": "nemotron-3.5-lightning:30b-a3b-q4_K_M",
+  "probe": "tool_text",
+  "seconds": 17.5,
+  "usage": {
+   "prompt_tokens": 277,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens": 50,
+   "total_tokens": 327
+  },
+  "error": null,
+  "tool_calls": [
+   {
+    "name": "report",
+    "arguments": "{\"answer\":\"391\"}"
+   }
+  ],
+  "text": "\n"
+ },
+ {
+  "model": "nemotron-3.5-lightning:30b-a3b-q4_K_M",
+  "probe": "tool_vision",
+  "seconds": 0.1,
+  "usage": null,
+  "error": "HTTP 400 {\"error\":{\"message\":\"Multimodal data provided, but model does not support multimodal requests.\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":null}}\n",
+  "tool_calls": [],
+  "text": ""
+ },
+ {
+  "model": "qwen2.5-coder:14b",
+  "probe": "tool_text",
+  "seconds": 6.9,
+  "usage": {
+   "prompt_tokens": 164,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens": 40,
+   "total_tokens": 204
+  },
+  "error": null,
+  "tool_calls": [],
+  "text": "{\n  \"name\": \"report\",\n  \"arguments\": {\n    \"answer\": {\n      \"type\": \"string\",\n      \"value\": \"391\"\n    }\n  }\n}"
+ },
+ {
+  "model": "qwen2.5-coder:14b",
+  "probe": "tool_vision",
+  "seconds": 0.0,
+  "usage": null,
+  "error": "HTTP 400 {\"error\":{\"message\":\"Multimodal data provided, but model does not support multimodal requests.\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":null}}\n",
+  "tool_calls": [],
+  "text": ""
+ }
+]

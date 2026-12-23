@@ -1,0 +1,13 @@
+# NOCA agent built from source at the v0.0.2-dev-v1 commit, dependencies from its uv.lock. NOT the signed image.
+FROM openclaw-sandbox:2026.11.13-trixie
+USER root
+COPY wheel/ /wheel/
+COPY agent/ /app/
+WORKDIR /app
+RUN python3 -m zipfile -e /wheel/uv-*.whl /wheel/x && install -m755 /wheel/x/uv-*.data/scripts/uv /usr/local/bin/uv \
+ && UV_PYTHON_DOWNLOADS=never UV_HTTP_TIMEOUT=60 uv sync --locked --no-dev --no-editable --python /usr/bin/python3 \
+ && useradd -m -u 10001 agent && install -d -o agent /var/lib/noca
+ENV PATH=/app/.venv/bin:/usr/local/bin:/usr/bin:/bin NOCA_AGENT_STATE_DIR=/var/lib/noca PYTHONDONTWRITEBYTECODE=1
+USER agent
+ENTRYPOINT ["noca-agent"]
+CMD ["--help"]

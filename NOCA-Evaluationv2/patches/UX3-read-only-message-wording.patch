@@ -1,0 +1,13 @@
+diff --git a/studio-6e72b7b/orchestrator/native_dashboard.py b/studio-6e72b7b/orchestrator/native_dashboard.py
+index 8097e5c..1abc2b0 100644
+--- a/studio-6e72b7b/orchestrator/native_dashboard.py
++++ b/studio-6e72b7b/orchestrator/native_dashboard.py
+@@ -702,7 +702,7 @@ class Handler(BaseHTTPRequestHandler):
+             self.json(405, {"error": "Endurance Monitor endpoints are strictly read-only"})
+             return
+         if getattr(self.server, "read_only", False):
+-            self.json(405, {"error": "Read-only endurance monitor; mutations are disabled"})
++            self.json(405, {"error": "This dashboard is read-only; no changes were made"})
+             return
+         origin = f"http://{HOST}:{self.server.server_port}"
+         if self.headers.get("Origin") != origin or self.headers.get_content_type() != "application/json":

@@ -1,0 +1,201 @@
+{
+ "utc": "2026-12-22T20:57:30Z",
+ "seconds": 11.6,
+ "checks": [
+  {
+   "test": "T08",
+   "name": "Ollama, OpenClaw and dashboard readiness",
+   "status": "PASS",
+   "seconds": 0.05,
+   "detail": {
+    "http://127.0.0.1:11434/api/version": 200,
+    "http://127.0.0.1:18789/readyz": 200,
+    "http://127.0.0.1:19001/health": 200
+   }
+  },
+  {
+   "test": "T08",
+   "name": "Services bound to loopback only",
+   "status": "PASS",
+   "seconds": 0.02,
+   "detail": [
+    "127.0.0.1:11434",
+    "127.0.0.1:18789",
+    "127.0.0.1:19001"
+   ]
+  },
+  {
+   "test": "T03",
+   "name": "Displayed ready models are installed",
+   "status": "PASS",
+   "seconds": 0.18,
+   "detail": {
+    "shown": {
+     "qwen4:35b-a3b-q4_K_M": true,
+     "qwen2.5-coder:14b": true,
+     "nemotron-3.5-lightning:30b-a3b-q4_K_M": true,
+     "qwen2.5-coder:7b": true,
+     "bilge-9b-base": true,
+     "bilge-27b-translate": true
+    },
+    "installed": 18,
+    "installed_not_shown": [
+     "codegemma:latest",
+     "codellama:13b",
+     "codellama:latest",
+     "deepseek-coder:latest",
+     "deepseek-r1:14b",
+     "deepseek-r1:32b",
+     "gemma2:2b",
+     "gemma2:latest",
+     "llama3.1:latest",
+     "llama3.2:latest",
+     "llama3.3:latest",
+     "mistral:latest",
+     "phi4:latest",
+     "qwen2.5-coder:latest"
+    ]
+   }
+  },
+  {
+   "test": "T04",
+   "name": "Navigation and virtual office markup served",
+   "status": "PASS",
+   "seconds": 0.03,
+   "detail": "status 200"
+  },
+  {
+   "test": "T04",
+   "name": "Agents endpoint lists the eight roles",
+   "status": "PASS",
+   "seconds": 0.02,
+   "detail": [
+    "Main Orchestrator",
+    "Requirements Engineer",
+    "Software Architect",
+    "Software Developer",
+    "QA Engineer",
+    "Security Reviewer",
+    "DevOps Engineer",
+    "Technical Writer"
+   ]
+  },
+  {
+   "test": "T05",
+   "name": "Endurance API answers",
+   "status": "PASS",
+   "seconds": 0.04,
+   "detail": {
+    "runs": 0,
+    "payload_keys": [
+     "available",
+     "detail",
+     "read_only_mode",
+     "runs"
+    ],
+    "status": null
+   }
+  },
+  {
+   "test": "T06",
+   "name": "Dashboard telemetry matches nvidia-smi and WMI",
+   "status": "PASS",
+   "seconds": 2.61,
+   "detail": {
+    "dashboard": {
+     "vram_used_mib": 494,
+     "vram_total_mib": 20475,
+     "ram_total_gib": 63.69,
+     "ram_used_gib": 19.8
+    },
+    "independent": {
+     "vram_used_mib": 494,
+     "vram_total_mib": 20475,
+     "ram_total_gib": 63.69,
+     "ram_used_gib": 19.83
+    },
+    "cpu_percent": 4.2
+   }
+  },
+  {
+   "test": "T07",
+   "name": "Mutations refused (isolated)",
+   "status": "PASS",
+   "seconds": 0.12,
+   "detail": {
+    "/api/intake": 405,
+    "/api/control": 405,
+    "/api/approve": 405,
+    "/api/execution-mode": 405,
+    "/api/role-model": 405,
+    "/api/test-spec": 405,
+    "/api/continue": 405
+   }
+  },
+  {
+   "test": "T07",
+   "name": "Mutations refused (live)",
+   "status": "PASS",
+   "seconds": 0.11,
+   "detail": {
+    "/api/intake": 405,
+    "/api/control": 405,
+    "/api/approve": 405,
+    "/api/execution-mode": 405,
+    "/api/role-model": 405,
+    "/api/test-spec": 405,
+    "/api/continue": 405
+   }
+  },
+  {
+   "test": "T07",
+   "name": "No key gives 401, foreign Host gives 403",
+   "status": "PASS",
+   "seconds": 0.03,
+   "detail": "401/403"
+  },
+  {
+   "test": "T02",
+   "name": "Chat returns a local model reply (isolated)",
+   "status": "PASS",
+   "seconds": 3.66,
+   "detail": {
+    "status": 200,
+    "text": "PINEAPPLE",
+    "tokens": 4
+   }
+  },
+  {
+   "test": "T09",
+   "name": "Malformed chat requests rejected",
+   "status": "PASS",
+   "seconds": 0.07,
+   "detail": {
+    "unknown_model": 409,
+    "bad_effort": 400,
+    "empty": 400
+   }
+  },
+  {
+   "test": "T09",
+   "name": "Ollama down: dashboard stays up and reports it",
+   "status": "PASS",
+   "seconds": 4.65,
+   "detail": {
+    "ollama_online": false,
+    "health": 200,
+    "chat": 409
+   }
+  },
+  {
+   "test": "T10",
+   "name": "Network condition during the chat check",
+   "status": "PASS",
+   "seconds": 0.0,
+   "detail": {
+    "internet_dns_during_run": false,
+    "note": "chat result above was produced under this condition"
+   }
+  }
+ ]
+}
